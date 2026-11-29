@@ -73,3 +73,35 @@ patient read-back get simpler.
   read-back after a correction is built from the corrected words. The transcript log keeps the verbatim original.
 - `python -m agent.build_lines --changed` converts only new or edited lines and keeps the reviewed ones as they are.
 
+## R7: red-flag recall in every script, look-alikes confirm instead of escalate (#109, #110)
+
+- **Two readings of native script** (`text.py`, `translit(s, schwa=True)`): the second drops a medial inherent
+  vowel in the usual vowel-consonant-_-consonant-vowel position ("maranaa" -> "marnaa", Bengali "morote" -> "morte")
+  and keeps the Bengali final "o" after a conjunct ("rokt" -> "rokto"). It is used **only for lexicon matching**;
+  what is stored, shown and read back is unchanged. Bengali ya/dda typed with a separate nukta now read as y/r
+  ("hoye", "pore"), Bengali a reads "o" ("obosh").
+- **Short words** (skeleton of 3 or fewer) match their spelling up to vowel length and chchh/chh ("khuun" = "khoon",
+  "ichchhe" = "ichhe"); "mein/me/main" are one word for matching.
+- **Vowels count**: a skeleton match whose vowels differ (sonstha ~ susti, baaki ~ buke, poshan ~ poison) no longer
+  matches. This is what cut the FLEURS false emergencies.
+- **Negation**: a phrase that is negative itself ("saans nahi aa", "bol nahi pa", "full sentence nahi") is never
+  negated, and "theek se" / "thik moto" (properly) is not a negation.
+- **Strong vs weak**: an exact or skeleton match of a red-flag phrase escalates at once, as before. A *weak* match
+  never escalates: a look-alike word (`_LOOKALIKE`: pension ~ poison, murgi ~ mirgi, behas ~ behosh, sena/sone ~
+  seena next to a pain word), a one-word pattern with an everyday meaning (`_AMBIGUOUS`: bish, fit, jhatka, neel,
+  zeher, saanp), a word one letter off a red-flag word, or a red-flag word only in `transcript.alternatives`.
+  It gets **one direct yes/no question** (`core._RF_ASK`; every concept in `rules.CONFIRM` has one, lines `yn_*`),
+  at most one per turn, never on a turn that escalates, each question once per call. "Yes" adds the signs
+  (`_RF_YES`) and the rules decide; "no" goes to `_internal.rf_denied`. Every question and its answer is logged in
+  `_internal.rf_log` (turn, concept, question, heard, answer) so false confirms can be measured on real calls.
+- **K's acoustic candidates (optional, no contract change)**: `transcript.critical_candidates` (or a top-level
+  `critical_candidates`) = `[{id, heard, margin}]`, `id` from `data/asr_critical_words_v1.jsonl`. A candidate whose
+  `margin` is not below `-AGENT_CRITICAL_MARGIN` (default 1.0; no margin = supported) is treated like a weak match:
+  a confirm question for its red-flag concept, never an escalation. Absent or malformed: ignored.
+- Rule changes (all within SAFETY.md section 3): E7 also on pregnancy with blurred vision, severe headache or high
+  fever, on the waters breaking ("water broke", "jol bhenge") and on a baby not moving; E13 on "sugar gir gayi" with
+  shaking, sweating, confusion or drowsiness; E8 on an unconscious child; E11 on head injury with lethargy; U2 on
+  "vomits everything". The lexicon additions are in `_LEX_R7`.
+- Gate: `python -m eval.agent.script_audit --fleurs DIR` (numbers in `eval/agent/RESULTS.md`); tests in
+  `tests/test_agent_recall.py`.
+

@@ -299,5 +299,90 @@
   "en": "Have you ever had thoughts of harming yourself? Please say yes or no.",
   "hi": "Kya kabhi khud ko nuksaan pahunchane ka khayal aaya hai? Haan ya nahi boliye.",
   "bn": "Kokhono nijer khoti korar kotha mone hoyechhe? Hya ba na bolun."
+ },
+ "yn_vomit_blood": {
+  "en": "Is there blood in the vomit? Please say yes or no.",
+  "hi": "Kya ulti mein khoon aa raha hai? Haan ya nahi boliye.",
+  "bn": "Bomir sathe ki rokto aschhe? Hya ba na bolun."
+ },
+ "yn_black_stool": {
+  "en": "Is the stool black, like tar? Please say yes or no.",
+  "hi": "Kya paakhaana kaala aa raha hai? Haan ya nahi boliye.",
+  "bn": "Paikhana ki kalo hochhe? Hya ba na bolun."
+ },
+ "yn_stroke": {
+  "en": "Did the face, one arm or leg, the speech or the balance change suddenly? Please say yes or no.",
+  "hi": "Kya achanak chehra, ek haath ya pair, bolna ya santulan badal gaya? Haan ya nahi boliye.",
+  "bn": "Hothat ki mukh, ek haat ba pa, kotha ba bharsamya bodle gechhe? Hya ba na bolun."
+ },
+ "yn_vision": {
+  "en": "Did the eyesight change suddenly? Please say yes or no.",
+  "hi": "Kya achanak dikhna kam ya dhundhla ho gaya? Haan ya nahi boliye.",
+  "bn": "Hothat ki chokhe dekhte osubidha hochhe? Hya ba na bolun."
+ },
+ "yn_seizure": {
+  "en": "Is someone having fits or jerking of the body? Please say yes or no.",
+  "hi": "Kya kisi ko jhatke ya daura aa raha hai? Haan ya nahi boliye.",
+  "bn": "Karo ki khichuni ba jhakuni hochhe? Hya ba na bolun."
+ },
+ "yn_poison": {
+  "en": "Did someone swallow poison, pesticide or too many tablets? Please say yes or no.",
+  "hi": "Kya kisi ne zeher, keede maarne ki dawa ya bahut goliyan kha li hain? Haan ya nahi boliye.",
+  "bn": "Keu ki bish, poka marar oshudh ba onek oshudh kheye felechhe? Hya ba na bolun."
+ },
+ "yn_snakebite": {
+  "en": "Did a snake bite someone? Please say yes or no.",
+  "hi": "Kya kisi ko saanp ne kaata hai? Haan ya nahi boliye.",
+  "bn": "Karo ki shaap kamrechhe? Hya ba na bolun."
+ },
+ "yn_head_injury": {
+  "en": "Did someone hit their head? Please say yes or no.",
+  "hi": "Kya sir par chot lagi hai? Haan ya nahi boliye.",
+  "bn": "Mathay ki chot legechhe? Hya ba na bolun."
+ },
+ "yn_burn": {
+  "en": "Is there a large burn? Please say yes or no.",
+  "hi": "Kya koi bada jalne ka ghaav hai? Haan ya nahi boliye.",
+  "bn": "Ki onekta pure gechhe? Hya ba na bolun."
+ },
+ "yn_worst_headache": {
+  "en": "Is this the worst headache ever, or did it start within seconds? Please say yes or no.",
+  "hi": "Kya yeh ab tak ka sabse tez sir dard hai, ya ekdum achanak shuru hua? Haan ya nahi boliye.",
+  "bn": "Eta ki ekhon porjonto sobcheye kharap matha byatha, ba hothat shuru holo? Hya ba na bolun."
+ },
+ "yn_stiff_neck": {
+  "en": "Is the neck stiff? Please say yes or no.",
+  "hi": "Kya gardan akad gayi hai? Haan ya nahi boliye.",
+  "bn": "Ghaar ki shokto hoye gechhe? Hya ba na bolun."
+ },
+ "yn_confusion": {
+  "en": "Is the person confused or not making sense? Please say yes or no.",
+  "hi": "Kya woh ulti-seedhi baatein kar rahe hain ya pehchaan nahi rahe? Haan ya nahi boliye.",
+  "bn": "Uni ki ulto palta bolchhen ba chinte parchhen na? Hya ba na bolun."
+ },
+ "yn_drowsy": {
+  "en": "Is the person very sleepy or hard to wake? Please say yes or no.",
+  "hi": "Kya woh bahut sust hain ya jagaane par bhi nahi uth rahe? Haan ya nahi boliye.",
+  "bn": "Uni ki khub jhimiye achhen ba dakle uthchhen na? Hya ba na bolun."
+ },
+ "yn_baby_moving": {
+  "en": "Is the baby in the womb moving less than usual? Please say yes or no.",
+  "hi": "Kya pet mein bachcha roz se kam hil raha hai? Haan ya nahi boliye.",
+  "bn": "Peter bachcha ki onyo diner cheye kom norchhe? Hya ba na bolun."
+ },
+ "yn_water_broke": {
+  "en": "Has the water broken? Please say yes or no.",
+  "hi": "Kya paani ki thaili phat gayi hai, paani gir raha hai? Haan ya nahi boliye.",
+  "bn": "Ki jol bhenge gechhe? Hya ba na bolun."
+ },
+ "yn_not_feeding": {
+  "en": "Is the child unable to drink or breastfeed? Please say yes or no.",
+  "hi": "Kya bachcha doodh ya paani nahi pee pa raha? Haan ya nahi boliye.",
+  "bn": "Bachcha ki dudh ba jol khete parchhe na? Hya ba na bolun."
+ },
+ "yn_vomits_everything": {
+  "en": "Is the child vomiting everything? Please say yes or no.",
+  "hi": "Kya bachcha jo bhi khata-peeta hai, sab ulti kar deta hai? Haan ya nahi boliye.",
+  "bn": "Bachcha ki ja khachhe sob bomi kore dichhe? Hya ba na bolun."
  }
 }

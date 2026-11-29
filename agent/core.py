@@ -60,7 +60,8 @@ def _new_state(lang: str) -> dict:
 def _r4_defaults() -> dict:
     """R4 bookkeeping (phone_in work). Added with setdefault, so states saved by older agent versions still load."""
     return {"reasked": [], "unclear": {}, "queue": [], "stt_fail": 0, "yn_mode": False, "yn": {}, "yn_signs": [],
-            "rf_asked": [], "lang_cand": None, "last_q": None, "duration_coarse": None, "age_coarse": None}
+            "rf_asked": [], "lang_cand": None, "last_q": None, "duration_coarse": None, "age_coarse": None,
+            "rf_pending": None, "rf_log": [], "rf_denied": []}
 
 
 def _age_band(a: int | None) -> str | None:
@@ -344,7 +345,7 @@ def _clinician_summary(state: dict, flags: list[dict]) -> str | None:
     if signs:
         parts.append("Signs mentioned: " + ", ".join(signs) + ".")
     if st.get("yn"):
-        parts.append("Yes/no answers (speech was hard to understand): " + "; ".join(
+        parts.append("Yes/no answers to direct questions: " + "; ".join(
             f"{LINES[k]['en'].replace(' Please say yes or no.', '')} {v}" for k, v in st["yn"].items()) + ".")
     if st.get("unclear"):
         parts.append("Not understood after one re-ask: " + "; ".join(
@@ -453,8 +454,61 @@ _YN_OF = {"q_duration": "yn_duration", "q_duration_retry": "yn_duration", "q_age
 _YN_SIGN = {"yn_chest": "chest", "yn_breath": "breathless", "yn_bleeding": "bleeding", "yn_unconscious": "unconscious",
             "yn_I_gas": "sweating", "yn_I_one_side": "one_side", "yn_I_sudden": "sudden",
             "yn_I_tension": "self_harm"}
-_RF_ASK = [("chest", "yn_chest"), ("breathless", "yn_breath"), ("unconscious", "yn_unconscious"),
-           ("bleeding", "yn_bleeding")]
+# R7: a red-flag sign heard only weakly (a look-alike word such as 'pension' ~ poison, a near-miss spelling, a word
+# only in an n-best alternative, or K's acoustic `critical_candidates`) gets one direct yes/no question, in this
+# order of priority. A "yes" adds the signs in _RF_YES (default: the concept itself), so the red-flag rules then judge
+# it like the spoken words; a "no" records it as denied. Every concept in rules.CONFIRM has a question.
+_RF_ASK = [("self_harm", "yn_I_tension"), ("chest", "yn_chest"), ("breath_severe", "yn_breath"),
+           ("breathless", "yn_breath"), ("unconscious", "yn_unconscious"), ("unresponsive_speech", "yn_unconscious"),
+           ("seizure", "yn_seizure"), ("face_droop", "yn_stroke"), ("speech_slurred", "yn_stroke"),
+           ("arm_cant_lift", "yn_stroke"), ("one_side", "yn_stroke"), ("imbalance", "yn_stroke"),
+           ("vision", "yn_vision"), ("poison", "yn_poison"), ("snakebite", "yn_snakebite"),
+           ("vomit_blood", "yn_vomit_blood"), ("heavy_bleeding", "yn_bleeding"), ("bleeding", "yn_bleeding"),
+           ("black_stool", "yn_black_stool"), ("worst_headache", "yn_worst_headache"),
+           ("head_injury", "yn_head_injury"), ("burn_major", "yn_burn"), ("stiff_neck", "yn_stiff_neck"),
+           ("confusion", "yn_confusion"), ("drowsy", "yn_drowsy"), ("lethargic", "yn_drowsy"),
+           ("baby_not_moving", "yn_baby_moving"), ("water_broke", "yn_water_broke"),
+           ("not_feeding", "yn_not_feeding"), ("vomits_everything", "yn_vomits_everything"),
+           ("fainting", "yn_unconscious")]
+_RF_YES = {"breath_severe": {"breathless", "breath_severe"}, "breathless": {"breathless"},
+           "unconscious": {"unconscious"}, "unresponsive_speech": {"unconscious", "unresponsive_speech"},
+           "fainting": {"unconscious", "fainting"}, "one_side": {"one_side", "weakness", "sudden"},
+           "imbalance": {"imbalance", "sudden"}, "vision": {"vision", "sudden"},
+           "face_droop": {"face_droop", "sudden"}, "speech_slurred": {"speech_slurred", "sudden"},
+           "arm_cant_lift": {"arm_cant_lift", "sudden"}, "drowsy": {"drowsy", "lethargic"},
+           "lethargic": {"drowsy", "lethargic"}, "baby_not_moving": {"baby_not_moving", "pregnant"},
+           "heavy_bleeding": {"bleeding", "heavy_bleeding"}, "vomit_blood": {"vomit_blood", "bleeding"}}
+assert {c for c, _ in _RF_ASK} >= rules.CONFIRM, "every red-flag concept needs a confirm question"
+_CRITICAL_MARGIN = float(os.environ.get("AGENT_CRITICAL_MARGIN", "1.0"))
+
+
+def _critical_concepts(cands) -> set[str]:
+    """Red-flag concepts behind K's optional `critical_candidates` [{id, heard, margin}] (issue #110): an entry id of
+    data/asr_critical_words_v1.jsonl (or any romanised phrase id like 'seene_mein_dard') whose re-score margin is
+    not worse than -AGENT_CRITICAL_MARGIN. Treated like a weak match: a confirm question, never an escalation."""
+    out: set[str] = set()
+    if not isinstance(cands, list):
+        return out
+    for c in cands[:10]:
+        if not isinstance(c, dict) or not isinstance(c.get("id"), str):
+            continue
+        m = c.get("margin")
+        if isinstance(m, (int, float)) and m < -_CRITICAL_MARGIN:
+            continue
+        phrase = _CRITICAL_IDS.get(c["id"]) or c["id"].replace("_", " ")
+        out |= rules.signs(phrase)[0] & rules.CONFIRM
+    return out
+
+
+def _load_critical_ids() -> dict[str, str]:
+    p = HERE.parent / "data" / "asr_critical_words_v1.jsonl"
+    try:
+        return {r["id"]: r["canonical_roman"] for r in map(json.loads, p.read_text(encoding="utf-8").splitlines())}
+    except (OSError, ValueError, KeyError):
+        return {}
+
+
+_CRITICAL_IDS = _load_critical_ids()
 _FIELD_OF = {"q_duration": "duration", "q_duration_retry": "duration", "q_age_self": "age", "q_age_other": "age",
              "q_age_retry": "age"}
 
@@ -679,6 +733,19 @@ def turn(req: dict) -> dict:
             yn_ans = rules.yes_no(text)
             if prev in LINES and prev.startswith("yn_"):
                 _apply_yn(state, prev, yn_ans)
+            rf = st.get("rf_pending")
+            st["rf_pending"] = None
+            if rf and prev == dict(_RF_ASK).get(rf):  # answer to a confirm question about a weakly heard red flag
+                if yn_ans == "yes":
+                    add = _RF_YES.get(rf, {rf})
+                    st["signs"] = sorted(set(st["signs"]) | add)
+                    st["yn_signs"] = sorted(set(st["yn_signs"]) | (add - sig_before))
+                elif yn_ans == "no":
+                    st["rf_denied"] = sorted(set(st.get("rf_denied") or []) | {rf})
+                for entry in reversed(st.get("rf_log") or []):
+                    if entry["concept"] == rf and entry["answer"] is None:
+                        entry["answer"] = yn_ans or "unclear"
+                        break
             last_q = LINES[st["pending"]]["en"] if st.get("pending") in LINES else None
             u, meta = _llm_understand(state, text, last_q)
             debug.update(meta)
@@ -730,8 +797,13 @@ def turn(req: dict) -> dict:
                 escalation = {"level": level, "message": None, "call": call,
                               "reason_clinician": "; ".join(f["id"] for f in (new_e or new_u))}
             # prompt spec: a red-flag word that may have been misheard is asked about directly, never ignored
-            maybe = [] if new_flags else [c for c, _ in _RF_ASK if c in rules.maybe_flags(
-                text, tr.get("alternatives")) and c not in st["signs"] and c not in st["rf_asked"]]
+            # R7: the same for look-alike matches and K's acoustic candidates; never on top of an escalation, at most
+            # one question per turn, each concept asked once per call
+            heard_weak = (rules.maybe_flags(text, tr.get("alternatives")) |
+                          _critical_concepts(tr.get("critical_candidates", req.get("critical_candidates"))))
+            asked_q = {dict(_RF_ASK)[c] for c in st["rf_asked"] if c in dict(_RF_ASK)}
+            maybe = [] if new_flags else [c for c, q in _RF_ASK if c in heard_weak and c not in st["signs"]
+                                          and c not in st["rf_asked"] and q not in asked_q]
             understood = bool(set(st["signs"]) - sig_before or rules.idioms(text) or yn_ans or
                               state["patient"]["age_years"] != pre_age or st["duration_days"] != pre_dur or
                               (u and (u.get("symptoms") or u.get("chief_complaint_en"))))
@@ -742,6 +814,9 @@ def turn(req: dict) -> dict:
                 st["rf_asked"].append(maybe[0])
                 key = dict(_RF_ASK)[maybe[0]]
                 st["asked"].append(key)
+                st["rf_pending"] = maybe[0]
+                st.setdefault("rf_log", []).append({"turn": req["turn"], "concept": maybe[0], "question": key,
+                                                    "heard": text[:200], "answer": None})
                 if state["phase"] == "confirming":
                     state["phase"] = "collecting"
             elif (low_conf or (st["yn_mode"] and prev and prev.startswith("yn_"))) and not understood:
