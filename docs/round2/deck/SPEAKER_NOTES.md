@@ -22,9 +22,9 @@ The device question comes up here. In the clinic the patient needs no phone: Bol
 
 Say plainly that neither of us is a clinician. The rules come from standard signs (stroke face-arm-speech-time, WHO child danger signs, pregnancy danger signs as taught to ASHAs), and a doctor must review them before any pilot (SAFETY.md section 8).
 
-## Slide 6. How well it works so far (synthetic test cases)
+## Slide 6. How well it works: a fresh test set, frozen before the run
 
-All cases are synthetic, written by us; the sets are small, so one case moves recall by about 5 points. Be open about the second run the same day (`20261115-151902`): with the model slower, Bolo caught 17 of 19 held-out emergencies (89%); both misses came on turns where the AI timed out and the rules lacked the wording, so standard stroke phrasings were added to the rules. Model: Gemini Flash-Lite, free tier. Run ids `20261115-014720` and `20261115-151902`. On 29 Nov fill the v2 rows from `docs/round2/TESTSET_BRIEF.md`; if space is short, drop the v1 rows except the "naming a condition" row.
+The 24 cases (Hindi, Bengali, code-mixed; 10 emergency, 5 urgent, 3 routine, 6 hard negatives) were written on 27 Nov by an AI assistant that was not allowed to see Bolo's code or earlier test sets, and frozen before the first run (`data/intake_holdout_v2.README.md`). They are synthetic, written by our side, and small: one case moves emergency recall by 10 points. Human-written cases from the team are reported separately if they land before the freeze. Bolo's one false emergency was a hard negative in Bengali (bn-v2r-16). The earlier v1 held-out set (Bolo 95% of emergencies, plain chatbot 20 condition/medicine replies) was later used for fixes, so we no longer lead with it. Run `eval/agent/results/20261129-163453`, model Gemini 3.5 Flash-Lite, free tier.
 
 ## Slide 7. What Bolo depends on, and what happens when it fails
 
