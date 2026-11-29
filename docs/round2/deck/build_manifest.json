@@ -1,9 +1,9 @@
 {
-  "built_at": "2026-11-29T11:14:27+00:00",
-  "git_sha": "f8aa5556813ee7d50769670cd0a3bc3184ddc3b0",
+  "built_at": "2026-11-29T18:56:11+00:00",
+  "git_sha": "89727af81542365b68f9d27d84858b61a08732a1",
   "input": {
     "path": "docs/round2/DECK.md",
-    "sha256": "6ef39b5f044bf45449f3f513ced40043443433f416a3c2668b477432df72e0ea"
+    "sha256": "75df6ad80225d9561ca602b76dcccbe1949fa82177624051515540371277e17c"
   },
   "browser": "chrome.exe",
   "outputs": {
@@ -12,7 +12,7 @@
     "pdf": "docs/round2/Bolo_Round2_Deck.pdf"
   },
   "slides": 9,
-  "pdf_bytes": 123574,
+  "pdf_bytes": 810550,
   "pages": 9,
   "page_size_pt": [
     960,
