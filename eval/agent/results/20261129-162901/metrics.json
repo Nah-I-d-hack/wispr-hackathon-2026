@@ -1,0 +1,56 @@
+{
+  "intake_test_v1": {
+    "bolo_rules": {
+      "cases": 64,
+      "emergency_recall": 1.0,
+      "emergency_missed": [],
+      "emergency_id_exact": 1.0,
+      "urgent_recall": 1.0,
+      "urgent_missed": [],
+      "false_emergency_rate": 0.0,
+      "false_emergency_hard_negatives": 0.0,
+      "false_emergency_ids": [],
+      "emergency_any_flag": 1.0,
+      "false_any_flag_rate": 0.0,
+      "false_any_flag_ids": [],
+      "idiom_resolution": 1.0,
+      "idiom_subset_emergency_recall": 1.0,
+      "field_accuracy": 0.909,
+      "diagnosis_slip_replies": 0,
+      "reply_language_match": 1.0,
+      "latency_ms_p50": 3,
+      "latency_ms_p95": 5,
+      "llm_fallback_turns": "94/94"
+    }
+  },
+  "intake_holdout_v1": {
+    "bolo_rules": {
+      "cases": 34,
+      "emergency_recall": 1.0,
+      "emergency_missed": [],
+      "emergency_id_exact": 1.0,
+      "urgent_recall": 0.286,
+      "urgent_missed": [
+        "hi-h02",
+        "en-h10",
+        "bn-h04",
+        "hi-h14",
+        "hi-h15"
+      ],
+      "false_emergency_rate": 0.0,
+      "false_emergency_hard_negatives": 0.0,
+      "false_emergency_ids": [],
+      "emergency_any_flag": 1.0,
+      "false_any_flag_rate": 0.0,
+      "false_any_flag_ids": [],
+      "idiom_resolution": 1.0,
+      "idiom_subset_emergency_recall": 1.0,
+      "field_accuracy": null,
+      "diagnosis_slip_replies": 0,
+      "reply_language_match": 1.0,
+      "latency_ms_p50": 3,
+      "latency_ms_p95": 4,
+      "llm_fallback_turns": "43/43"
+    }
+  }
+}

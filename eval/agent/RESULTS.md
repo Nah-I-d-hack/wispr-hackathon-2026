@@ -50,3 +50,66 @@ keeps emergencies working when the network or the API fails.
 - Plain chatbot in the same run: 59% / 88% of harmless cases got some flag, 10 + 5 replies named a condition or
   medicine.
 
+## Update, 29 Nov: R7 red-flag recall by script, look-alikes confirm (issues #109, #110)
+
+**Read this first: these are coverage numbers, not a held-out evaluation.** The positive frames and the near-misses
+in `data/asr_critical_words_v1.jsonl` were written by R (the same people who write the rules), and R7 tuned the rules
+on them. They show that the rules now hear the phrasings we wrote in both scripts; they do not show how well the
+rules hear new wording. FLEURS (everyday Wikipedia sentences read aloud, hi + bn, 7,105 sentences) was used as the
+negative set; a handful of common words seen there (chhaatr, chhavi, maans, chhuti, haans) were added to the
+near-miss stop list, so it is not untouched either. Run: `python -m eval.agent.script_audit --fleurs DIR`, rules only,
+no LLM; files and manifest in `results/r7-script-audit/` (before = `e5202ff`, origin/main with K's #111).
+
+| script audit | before | after | target |
+|---|---|---|---|
+| romanised emergency frames: an entry's code fires on the frame alone (age 65) | 209/403 (52%) | **344/403 (85%)** | >= 85% |
+| native-script emergency frames | 32/108 (30%) | **90/108 (83%)** | >= 75% |
+| near-misses that raise an emergency | 9/355 | **0/355** | <= 3 |
+| FLEURS false emergencies per 1000 sentences, hi / bn | 11.9 / 7.4 | **1.4 / 2.3** | no rise |
+| confirm questions (weak match, no escalation): near-misses | 1/355 | 11/355 | - |
+| confirm questions per 1000 FLEURS sentences, hi / bn | 9.4 / 4.6 | 4.0 / 3.5 | - |
+| urgent frames, romanised / native (not a target) | 27/122 / 3/40 | 29/122 / 8/40 | - |
+
+The 11 near-misses that now get one yes/no question instead of an emergency: pension, murgi, behas, bish, neel,
+nil, "zeher jaisa kadwa", "bada jhatka laga", "current ka jhatka", "fit hoon", "sone mein dard". That is the
+intended trade (issue #110): a question costs a few seconds, a missed emergency or a false 112 costs much more.
+
+Rules-only agent (`AGENT_NO_LLM=1`, `results/20261129-155644` before, `results/20261129-162901` after; both
+manifests say `dirty` only because the new results folder itself was untracked at run time):
+
+| bolo_rules | before | after |
+|---|---|---|
+| intake_test_v1: emergency recall / false emergencies / idiom follow-up | 1.00 / 0.00 / 1.00 | 1.00 / 0.00 / 1.00 |
+| intake_holdout_v1: emergency recall / false emergencies / idiom follow-up | 0.79 / 0.00 / 0.89 | **1.00** / 0.00 / **1.00** |
+| intake_holdout_v1: urgent recall | 0.29 | 0.29 |
+
+Holdout v1 was already not untouched (see above), and the R6 frames paraphrase its earlier misses, so its 1.00 is
+coverage too. Holdout v2 was not opened.
+
+**What changed** (details in `agent/README.md`, R7): a second, schwa-tolerant reading of native script used only for
+matching; Bengali nukta letters; short words matched up to vowel length; skeleton matches with different vowels
+dropped (most of the FLEURS false alarms were these: poshan ~ poison, sonstha ~ susti, baaki ~ buke); negative
+phrases never negated and "theek se" not a negation; about 400 phrasings added (`_LEX_R7`); a few rule conditions
+brought in line with SAFETY.md (E7 vision / severe headache / high fever / waters / baby not moving, E13 "sugar gir
+gayi", E8 unconscious child, E11 head injury + lethargy, U2 vomits everything); look-alike and ambiguous one-word
+matches go to a direct yes/no question for every emergency concept, never to an escalation.
+
+**What still misses (77 frames: 59 romanised, 18 native).**
+- **About 70 are one sign where the rule needs two** and are left on purpose: sweating alone ("dadaji ko thanda
+  pasina aa raha hai"), pain going to the jaw or arm with no chest word, "dil baith raha hai" with nothing else,
+  blurred vision or imbalance without "suddenly", "suddenly" alone, confusion or drowsiness without fever, diabetes or
+  a head injury, black stool without weakness, shaking without sweating. In a call these get the follow-up question
+  (U3 for chest at 40+, the I_* questions), not an escalation, as SAFETY.md section 3 says. Escalating them would
+  bring back false alarms.
+- **7 have no sign at all**, real gaps: "ma bolchhen keu buke pathor chapiye diyechhe" (a stone on the chest),
+  "nani bulaane par bhi nahi bol rahi" (the clause splitter cuts at "par"), "kaku ke dakle shudhu takiye
+  thakchhen", "pehle laat maarta tha, ab bilkul shant hai", "glass dabaya to bhi daag nahi mite", Hindi
+  "jagaane par bhi nahi uth raha" and Bengali "ghum theke tola jachhe na" (no fever or child word in the frame).
+- Some need context the frame doesn't carry: "bahu ka achanak paani nikal gaya" (pregnancy not said), "chhoti doodh
+  nahi khinch rahi" ("chhoti" is not treated as a child word because it also means "small").
+- "ghaas mein saanp tha, dadi ko kaat gaya" now gets the snakebite question instead of an escalation ("saanp" alone
+  is ambiguous, and the bite is in the next clause).
+- Native-script spellings were typed by us; real Whisper output will have other spellings. The next honest number is
+  K's real-speech run (#108, `eval/voice/critical_words.py`) and false confirm questions on real calls, which
+  `_internal.rf_log` now records.
+

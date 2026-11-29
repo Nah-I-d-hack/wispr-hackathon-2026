@@ -1,0 +1,30 @@
+{
+  "what": "R7 script audit (eval/agent/script_audit.py) before/after, plus confirm-question rates (rules.maybe_flags)",
+  "label": "COVERAGE, not a held-out eval: the positive frames and near-misses were written by R and were used to tune the rules in R7",
+  "before_git": "e5202ff (origin/main with K's #111)",
+  "after_git": "c650af0",
+  "inputs": {
+    "data/asr_critical_words_v1.jsonl": "b2af9b87fd1b3839",
+    "fleurs": "google/fleurs hi_in + bn_in train/dev/test .tsv (transcripts only, CC BY 4.0), huggingface.co/datasets/google/fleurs/resolve/main/data/<lang>_in/<split>.tsv",
+    "fleurs_tsv_sha256_16": {
+      "bn_in.dev.tsv": "239a59e4d60a76d4",
+      "bn_in.test.tsv": "a7d892390778ce23",
+      "bn_in.train.tsv": "d76fc543be4c1103",
+      "hi_in.dev.tsv": "cea87c57a37a0d38",
+      "hi_in.test.tsv": "889e82e2875490f9",
+      "hi_in.train.tsv": "fa15b11ca73fd4e8"
+    }
+  },
+  "command": "python -m eval.agent.script_audit --fleurs DIR",
+  "models": "none (rules only, no LLM)",
+  "confirm_questions_before": {
+    "near_miss_confirm_questions": 1,
+    "fleurs_hi_confirm_per_1000": 9.4,
+    "fleurs_bn_confirm_per_1000": 4.6
+  },
+  "confirm_questions_after": {
+    "near_miss_confirm_questions": 11,
+    "fleurs_hi_confirm_per_1000": 4.0,
+    "fleurs_bn_confirm_per_1000": 3.5
+  }
+}
