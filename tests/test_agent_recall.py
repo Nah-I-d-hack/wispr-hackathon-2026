@@ -138,3 +138,17 @@ def test_script_audit_floor():
     rec = {k: v[0] / v[1] for k, v in s["recall_n"].items()}
     assert rec["roman/emergency"] >= 0.85 and rec["native/emergency"] >= 0.80, s["recall"]
     assert s["near_miss_emergencies"] == 0
+
+
+@pytest.mark.parametrize("text", ["ghaas mein saanp tha, dadi ko kaat gaya", "saanp dikha, phir usne pair pe kaat liya",
+                                  "khete shaap chhilo, baba ke kamreche", "there was a snake, it bit my father"])
+def test_snake_and_bite_in_different_clauses_escalates(text):
+    from agent import rules as _r
+    present, _ = _r.signs(text)
+    assert "snakebite" in present
+
+
+def test_snake_without_bite_is_not_an_emergency():
+    from agent import rules as _r
+    present, _ = _r.signs("ghar ke paas saanp dikha tha kal")
+    assert "snakebite" not in present

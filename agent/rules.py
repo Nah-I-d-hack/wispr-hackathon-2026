@@ -479,7 +479,16 @@ def _match_all(text: str, lex: dict[str, list[_Pat]]) -> tuple[set[str], set[str
                     if look and (not look[1] or _PAIN & set(words)) and \
                             not _neg_in(plain[max(0, i - 3): i] + plain[i + 1: i + 4]):
                         weak.add(look[0])
+    if lex is _LEX_C and "snakebite" not in present and "snakebite" not in negated:
+        # 'saanp tha, dadi ko kaat gaya': snake and bite in different clauses is still a plain snakebite report
+        allw = {w for cls in readings for cl in cls for w in _tokens(cl)[0]}
+        if allw & _SNAKE and any(_BITE.match(w) for w in allw):
+            present.add("snakebite")
     return present, negated - present, weak - present - negated
+
+
+_SNAKE = {"saanp", "saap", "saamp", "sanp", "sap", "shaap", "shap", "saanpo", "snake", "snakes"}
+_BITE = re.compile(r"^(kaat|kata|kaati|kati|kaate|kamr|kamor|dans|dasa|bit$|bitten|bite)")
 
 
 def match_concepts(text: str, lex: dict[str, list[_Pat]]) -> tuple[set[str], set[str]]:
