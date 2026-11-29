@@ -58,7 +58,7 @@ def translit(s: str) -> str:
     out: list[str] = []
     pending = ""  # inherent vowel owed by the last consonant
     prev_virama = False
-    for ch in s:
+    for i, ch in enumerate(s):
         e = _TABLE.get(ord(ch))
         if e is None:
             if pending and not ch.isalnum():
@@ -82,7 +82,10 @@ def translit(s: str) -> str:
             out.append(pending + val)
             pending = ""
         elif kind == "N":
-            out.append(pending + val)
+            # A word-final anusvara/chandrabindu only nasalises the vowel (नहीं = nahi, में = me, हैं = hai); writing
+            # it as "n" (nahiin) broke the 'nahi' patterns and negation. Inside a word it stays "n" (saans, aankh).
+            nxt = _TABLE.get(ord(s[i + 1])) if i + 1 < len(s) else None
+            out.append(pending + (val if val != "n" or (nxt and nxt[0] in "CVM") else ""))
             pending = ""
         elif kind == "D":
             out.append(pending + val)

@@ -144,7 +144,7 @@ IDIOMS: dict[str, list[str]] = {
 }
 
 _NON_NEGATABLE = {"child", "infant", "older", "leg", "pregnant", "diabetic", "severe", "sudden"}
-_NEG = {"nahi", "nahin", "nai", "na", "nei", "nay", "no", "not", "never", "nope", "mat", "bhabini", "korini",
+_NEG = {"nahi", "nahin", "nahii", "nahiin", "nai", "na", "nei", "nay", "no", "not", "never", "nope", "mat", "bhabini", "korini",
         "hoyni", "theek", "thik", "fine", "normal", "okay", "ok", "nothing", "none", "without"}
 
 
@@ -422,7 +422,7 @@ def bare_number(text: str) -> int | None:
 
 _YES = re.compile(r"\b(haan|haa|ha|han|haanji|ji haan|yes|yeah|yep|sahi|theek|thik|hyan|hya|hyaa|hae|correct|"
                   r"right|bilkul|achha)\b")
-_NO = re.compile(r"\b(nahi|nahin|nai|na|naa|no|nope|nei|not|bilkul nahi)\b")
+_NO = re.compile(r"\b(nahi|nahin|nahii|nahiin|nai|na|naa|no|nope|nei|not|bilkul nahi)\b")
 
 
 def yes_no(text: str) -> str | None:
