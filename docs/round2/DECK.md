@@ -114,8 +114,7 @@ them before any pilot (SAFETY.md section 8).
 *Speaker note:* The 24 cases (Hindi, Bengali, code-mixed; 10 emergency, 5 urgent, 3 routine, 6 hard negatives) were
 written on 27 Nov by an AI assistant that was not allowed to see Bolo's code or earlier test sets, and frozen before
 the first run (`data/intake_holdout_v2.README.md`). They are synthetic, written by our side, and small: one case
-moves emergency recall by 10 points. Human-written cases from the team are reported separately if they land before
-the freeze. Bolo's one false emergency was a hard negative in Bengali (bn-v2r-16). The earlier v1 held-out set
+moves emergency recall by 10 points. Bolo's one false emergency was a hard negative in Bengali (bn-v2r-16). The earlier v1 held-out set
 (Bolo 95% of emergencies, plain chatbot 20 condition/medicine replies) was later used for fixes, so we no longer
 lead with it. Run `eval/agent/results/20261129-163453`, model Gemini 3.5 Flash-Lite, free tier.
 
