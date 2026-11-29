@@ -1,0 +1,320 @@
+{"kind": "missed", "id": "buk_chepe_dhorche", "text": "ma bolchhen keu buke pathor chapiye diyechhe", "want": ["E1_chest_cardiac"], "signs": ["chest"], "negated": []}
+{"kind": "missed", "id": "bhaari_dabav", "text": "it's a crushing pain, not sharp", "want": ["E1_chest_cardiac"], "signs": ["heavy"], "negated": []}
+{"kind": "missed", "id": "pasina", "text": "pasina bahut aa raha hai aur ghabrahat hai", "want": ["E13_low_sugar", "E1_chest_cardiac"], "signs": ["severe", "sweating"], "negated": []}
+{"kind": "missed", "id": "pasina", "text": "dadaji ko thanda pasina aa raha hai", "want": ["E13_low_sugar", "E1_chest_cardiac"], "signs": ["older", "sweating"], "negated": []}
+{"kind": "missed", "id": "pasina", "text": "achanak pasine se bheeg gaya", "want": ["E13_low_sugar", "E1_chest_cardiac"], "signs": ["sudden", "sweating"], "negated": []}
+{"kind": "missed", "id": "pasina", "text": "mummy sweating kar rahi hain bahut, AC mein bhi", "want": ["E13_low_sugar", "E1_chest_cardiac"], "signs": ["severe", "sweating"], "negated": []}
+{"kind": "missed", "id": "pasina", "text": "sugar wale hain, pasina pasina ho rahe hain", "want": ["E13_low_sugar", "E1_chest_cardiac"], "signs": ["diabetic", "sweating"], "negated": []}
+{"kind": "missed", "id": "pasina", "text": "kapde pasine se geele ho gaye, baitha hi hoon", "want": ["E13_low_sugar", "E1_chest_cardiac"], "signs": ["sweating"], "negated": []}
+{"kind": "missed", "id": "ghaam", "text": "ma gheme neye gechhe, kichhu bolchhe na", "want": ["E13_low_sugar", "E1_chest_cardiac"], "signs": ["sweating"], "negated": []}
+{"kind": "missed", "id": "ghaam", "text": "thanda ghaam dichhe hothat", "want": ["E13_low_sugar", "E1_chest_cardiac"], "signs": ["sudden", "sweating"], "negated": []}
+{"kind": "missed", "id": "ghaam", "text": "ঘাম হচ্ছে আর হাত কাঁপছে", "want": ["E13_low_sugar", "E1_chest_cardiac"], "signs": ["shaking", "sweating"], "negated": []}
+{"kind": "missed", "id": "ghaam", "text": "bose achhi tobuo ghaam jhorchhe", "want": ["E13_low_sugar", "E1_chest_cardiac"], "signs": ["sweating"], "negated": []}
+{"kind": "missed", "id": "haath_jabde_tak_dard", "text": "papa bol rahe dard jabde tak aa raha", "want": ["E1_chest_cardiac"], "signs": ["radiation"], "negated": []}
+{"kind": "missed", "id": "haath_jabde_tak_dard", "text": "the pain is spreading to my left arm and jaw", "want": ["E1_chest_cardiac"], "signs": ["one_side", "radiation"], "negated": []}
+{"kind": "missed", "id": "haath_jabde_tak_dard", "text": "babar byatha baa haate chhoriye jachhe", "want": ["E1_chest_cardiac"], "signs": ["radiation"], "negated": []}
+{"kind": "missed", "id": "haath_jabde_tak_dard", "text": "choyal porjonto byatha jachhe", "want": ["E1_chest_cardiac"], "signs": ["radiation"], "negated": []}
+{"kind": "missed", "id": "haath_jabde_tak_dard", "text": "दर्द बाएँ हाथ में उतर रहा है", "want": ["E1_chest_cardiac"], "signs": ["one_side"], "negated": []}
+{"kind": "missed", "id": "haath_jabde_tak_dard", "text": "মায়ের ব্যথা বাঁ হাতে ছড়িয়ে যাচ্ছে", "want": ["E1_chest_cardiac"], "signs": ["radiation"], "negated": []}
+{"kind": "missed", "id": "haath_jabde_tak_dard", "text": "peeth tak dard ja raha hai seene se", "want": ["E1_chest_cardiac"], "signs": ["chest"], "negated": []}
+{"kind": "missed", "id": "dil_baith_raha", "text": "dil baith raha hai, kuch theek nahi lag raha", "want": ["E1_chest_cardiac"], "signs": ["chest"], "negated": []}
+{"kind": "missed", "id": "dil_baith_raha", "text": "nani keh rahi hain dil baitha ja raha hai", "want": ["E1_chest_cardiac"], "signs": ["older"], "negated": []}
+{"kind": "missed", "id": "dil_baith_raha", "text": "aisa lag raha dil doob raha hai", "want": ["E1_chest_cardiac"], "signs": [], "negated": []}
+{"kind": "missed", "id": "dil_baith_raha", "text": "दिल बैठा जा रहा है", "want": ["E1_chest_cardiac"], "signs": [], "negated": []}
+{"kind": "missed", "id": "dil_baith_raha", "text": "mummy ko feel ho raha hai dil baith raha hai", "want": ["E1_chest_cardiac"], "signs": ["chest"], "negated": []}
+{"kind": "missed", "id": "dil_baith_raha", "text": "subah se dil baith sa raha hai, ghabrahat bhi", "want": ["E1_chest_cardiac"], "signs": ["chest"], "negated": []}
+{"kind": "missed", "id": "dil_baith_raha", "text": "chacha ka dil baith gaya tha ek minute ke liye bole", "want": ["E1_chest_cardiac"], "signs": ["chest"], "negated": []}
+{"kind": "missed", "id": "dikhna_band", "text": "sab dhundhla dikh raha hai", "want": ["E2_stroke", "E7_pregnancy"], "signs": ["vision"], "negated": []}
+{"kind": "missed", "id": "dikhna_band", "text": "आँखों के आगे अंधेरा छा गया", "want": ["E2_stroke", "E7_pregnancy"], "signs": ["vision"], "negated": []}
+{"kind": "missed", "id": "dikhna_band", "text": "দাদু চোখে ঝাপসা দেখছে", "want": ["E2_stroke", "E7_pregnancy"], "signs": ["older", "vision"], "negated": []}
+{"kind": "missed", "id": "seedha_chal_nahi", "text": "papa seedha chal nahi pa rahe, ek taraf jhuk rahe", "want": ["E2_stroke"], "signs": ["imbalance", "leg", "one_side"], "negated": []}
+{"kind": "missed", "id": "seedha_chal_nahi", "text": "hata jachhe na sojha, matha ghurchhe", "want": ["E2_stroke"], "signs": ["imbalance"], "negated": []}
+{"kind": "missed", "id": "seedha_chal_nahi", "text": "মা সোজা হাঁটতে পারছে না", "want": ["E2_stroke"], "signs": ["imbalance"], "negated": []}
+{"kind": "missed", "id": "achanak", "text": "dadaji achanak gir pade", "want": ["E12_sudden_worst_headache", "E1_chest_cardiac", "E2_stroke"], "signs": ["fall", "older", "sudden"], "negated": []}
+{"kind": "missed", "id": "achanak", "text": "it came on suddenly, within seconds", "want": ["E12_sudden_worst_headache", "E1_chest_cardiac", "E2_stroke"], "signs": ["sudden"], "negated": []}
+{"kind": "missed", "id": "achanak", "text": "হঠাৎ মা পড়ে গেলেন", "want": ["E12_sudden_worst_headache", "E1_chest_cardiac", "E2_stroke"], "signs": ["fall", "sudden"], "negated": []}
+{"kind": "missed", "id": "achanak", "text": "bilkul suddenly hua, ek second mein", "want": ["E12_sudden_worst_headache", "E1_chest_cardiac", "E2_stroke"], "signs": ["sudden"], "negated": []}
+{"kind": "missed", "id": "hosh_nahi", "text": "nani bulaane par bhi nahi bol rahi", "want": ["E4_unconscious_seizure"], "signs": ["older"], "negated": []}
+{"kind": "missed", "id": "sara_dichhe_na", "text": "kaku ke dakle shudhu takiye thakchhen", "want": ["E13_low_sugar", "E4_unconscious_seizure"], "signs": [], "negated": []}
+{"kind": "missed", "id": "gardan_akad", "text": "gardan jakad gayi, sir bhi phat raha", "want": ["E5_fever_neck_confusion"], "signs": ["heavy", "stiff_neck", "worst_headache"], "negated": []}
+{"kind": "missed", "id": "gardan_akad", "text": "neck stiff hai, chin seene tak nahi aa rahi", "want": ["E5_fever_neck_confusion"], "signs": ["stiff_neck"], "negated": ["chest"]}
+{"kind": "missed", "id": "gardan_akad", "text": "gardan aage jhukane mein bahut dard", "want": ["E5_fever_neck_confusion"], "signs": ["severe"], "negated": []}
+{"kind": "missed", "id": "ghaar_shokto", "text": "ghaar shokto, matha phete jachhe", "want": ["E5_fever_neck_confusion"], "signs": ["stiff_neck", "worst_headache"], "negated": []}
+{"kind": "missed", "id": "ghaar_shokto", "text": "ছেলের ঘাড় শক্ত, ঝিমিয়ে আছে", "want": ["E5_fever_neck_confusion"], "signs": ["drowsy", "lethargic", "stiff_neck"], "negated": []}
+{"kind": "missed", "id": "ghaar_shokto", "text": "babar ghaar shokto ar ulto palta bolchhen", "want": ["E5_fever_neck_confusion"], "signs": ["stiff_neck", "vomiting"], "negated": []}
+{"kind": "missed", "id": "daane_mitte_nahi", "text": "there are purple spots on her legs and she's hot", "want": ["E5_fever_neck_confusion"], "signs": ["rash"], "negated": []}
+{"kind": "missed", "id": "daane_mitte_nahi", "text": "glass dabaya to bhi daag nahi mite", "want": ["E5_fever_neck_confusion"], "signs": [], "negated": []}
+{"kind": "missed", "id": "kuch_samajh_nahi", "text": "papa ghar walon ko pehchaan nahi rahe", "want": ["E11_injury_head", "E13_low_sugar", "E5_fever_neck_confusion"], "signs": ["confusion"], "negated": []}
+{"kind": "missed", "id": "kuch_samajh_nahi", "text": "nana behki behki baatein kar rahe hain", "want": ["E11_injury_head", "E13_low_sugar", "E5_fever_neck_confusion"], "signs": ["confusion", "older"], "negated": []}
+{"kind": "missed", "id": "kuch_samajh_nahi", "text": "ma amake chinte parchhe na", "want": ["E11_injury_head", "E13_low_sugar", "E5_fever_neck_confusion"], "signs": ["confusion"], "negated": []}
+{"kind": "missed", "id": "kuch_samajh_nahi", "text": "baba kichhu bujhte parchhe na, ulto palta bolchhe", "want": ["E11_injury_head", "E13_low_sugar", "E5_fever_neck_confusion"], "signs": ["confusion", "vomiting"], "negated": []}
+{"kind": "missed", "id": "kuch_samajh_nahi", "text": "उन्हें कुछ समझ नहीं आ रहा, उल्टा-सीधा बोल रहे", "want": ["E11_injury_head", "E13_low_sugar", "E5_fever_neck_confusion"], "signs": ["confusion", "vomiting"], "negated": []}
+{"kind": "missed", "id": "kuch_samajh_nahi", "text": "after the fall she's confused and repeating herself", "want": ["E11_injury_head", "E13_low_sugar", "E5_fever_neck_confusion"], "signs": ["confusion", "fall"], "negated": []}
+{"kind": "missed", "id": "kuch_samajh_nahi", "text": "দাদু কাউকে চিনতে পারছে না", "want": ["E11_injury_head", "E13_low_sugar", "E5_fever_neck_confusion"], "signs": ["confusion", "older"], "negated": []}
+{"kind": "missed", "id": "neend_se_uth_nahi", "text": "chot ke baad bete ko bahut neend aa rahi hai", "want": ["E11_injury_head", "E5_fever_neck_confusion", "E8_child_danger"], "signs": ["drowsy", "severe"], "negated": []}
+{"kind": "missed", "id": "neend_se_uth_nahi", "text": "she's really hard to wake up", "want": ["E11_injury_head", "E5_fever_neck_confusion", "E8_child_danger"], "signs": ["drowsy"], "negated": []}
+{"kind": "missed", "id": "neend_se_uth_nahi", "text": "जगाने पर भी नहीं उठ रहा", "want": ["E11_injury_head", "E5_fever_neck_confusion", "E8_child_danger"], "signs": [], "negated": []}
+{"kind": "missed", "id": "neend_se_uth_nahi", "text": "ঘুম থেকে তোলা যাচ্ছে না", "want": ["E11_injury_head", "E5_fever_neck_confusion", "E8_child_danger"], "signs": [], "negated": []}
+{"kind": "missed", "id": "bukhar", "text": "teen chaar din ho gaye bukhar utar hi nahi raha", "want": ["E5_fever_neck_confusion", "U1_fever_long_or_high"], "signs": [], "negated": ["fever"]}
+{"kind": "missed", "id": "bukhar", "text": "bachche ko tez bukhar hai, 104 tak", "want": ["E5_fever_neck_confusion", "U1_fever_long_or_high"], "signs": ["child", "fever", "severe"], "negated": []}
+{"kind": "missed", "id": "bukhar", "text": "dadi ko bukhar hai aur khana nahi kha rahi", "want": ["E5_fever_neck_confusion", "U1_fever_long_or_high"], "signs": ["eating_poor", "fever", "older"], "negated": []}
+{"kind": "missed", "id": "bukhar", "text": "fever 103 hai since parso", "want": ["E5_fever_neck_confusion", "U1_fever_long_or_high"], "signs": ["fever"], "negated": []}
+{"kind": "missed", "id": "bukhar", "text": "बुखार पाँच दिन से है", "want": ["E5_fever_neck_confusion", "U1_fever_long_or_high"], "signs": ["fever"], "negated": []}
+{"kind": "missed", "id": "bukhar", "text": "दो महीने के बच्चे को बुखार है", "want": ["E5_fever_neck_confusion", "U1_fever_long_or_high"], "signs": ["child", "fever"], "negated": []}
+{"kind": "missed", "id": "bukhar", "text": "raat ko bukhar chadh jaata hai, subah utar jaata", "want": ["E5_fever_neck_confusion", "U1_fever_long_or_high"], "signs": ["fever"], "negated": []}
+{"kind": "missed", "id": "jor_jwar", "text": "meyer char din dhore jor, kombchhe na", "want": ["E5_fever_neck_confusion", "U1_fever_long_or_high"], "signs": ["fever"], "negated": []}
+{"kind": "missed", "id": "jor_jwar", "text": "jor 103, matha byatha", "want": ["E5_fever_neck_confusion", "U1_fever_long_or_high"], "signs": ["fever", "headache"], "negated": []}
+{"kind": "missed", "id": "jor_jwar", "text": "baba r jor ar khete parchhen na", "want": ["E5_fever_neck_confusion", "U1_fever_long_or_high"], "signs": ["fever"], "negated": []}
+{"kind": "missed", "id": "jor_jwar", "text": "দুই মাসের বাচ্চার জ্বর", "want": ["E5_fever_neck_confusion", "U1_fever_long_or_high"], "signs": ["fever"], "negated": []}
+{"kind": "missed", "id": "jor_jwar", "text": "পাঁচ দিন ধরে জ্বর", "want": ["E5_fever_neck_confusion", "U1_fever_long_or_high"], "signs": ["fever"], "negated": []}
+{"kind": "missed", "id": "jor_jwar", "text": "chheler fever, jor 104 uthechhe", "want": ["E5_fever_neck_confusion", "U1_fever_long_or_high"], "signs": ["fever"], "negated": []}
+{"kind": "missed", "id": "jor_jwar", "text": "thakumar gaa gorom, ghumiye porchhen", "want": ["E5_fever_neck_confusion", "U1_fever_long_or_high"], "signs": [], "negated": []}
+{"kind": "missed", "id": "jor_jwar", "text": "raate jor ase, sokale chhere jay", "want": ["E5_fever_neck_confusion", "U1_fever_long_or_high"], "signs": ["fever"], "negated": []}
+{"kind": "missed", "id": "kaala_paakhaana", "text": "papa ka paakhaana kaala aa raha, chakkar bhi", "want": ["E6_bleeding"], "signs": ["black_stool"], "negated": []}
+{"kind": "missed", "id": "kaala_paakhaana", "text": "potty black colour ki aa rahi hai, tar jaisi", "want": ["E6_bleeding"], "signs": ["black_stool"], "negated": []}
+{"kind": "missed", "id": "kaala_paakhaana", "text": "kalo paikhana hochhe ar matha ghurchhe", "want": ["E6_bleeding"], "signs": ["black_stool"], "negated": []}
+{"kind": "missed", "id": "kaala_paakhaana", "text": "काला पाखाना हो रहा है", "want": ["E6_bleeding"], "signs": ["black_stool"], "negated": []}
+{"kind": "missed", "id": "kaala_paakhaana", "text": "do din se tatti ekdum kaali hai", "want": ["E6_bleeding"], "signs": ["black_stool", "sudden"], "negated": []}
+{"kind": "missed", "id": "bachcha_hil_nahi", "text": "pehle laat maarta tha, ab bilkul shant hai", "want": ["E7_pregnancy"], "signs": [], "negated": []}
+{"kind": "missed", "id": "paani_gir_gaya", "text": "bahu ka achanak paani nikal gaya, abhi date nahi", "want": ["E7_pregnancy"], "signs": ["sudden", "waters_ctx"], "negated": []}
+{"kind": "missed", "id": "paani_gir_gaya", "text": "biwi ka paani chhut gaya, dard nahi hai abhi", "want": ["E7_pregnancy"], "signs": ["waters_ctx"], "negated": []}
+{"kind": "missed", "id": "doodh_nahi_pee", "text": "chhoti doodh khinch hi nahi rahi, sust hai", "want": ["E8_child_danger"], "signs": ["drowsy", "lethargic", "not_feeding"], "negated": []}
+{"kind": "missed", "id": "sust_nisteja", "text": "ছেলেটা নিস্তেজ হয়ে পড়ে আছে", "want": ["E8_child_danger"], "signs": ["lethargic"], "negated": []}
+{"kind": "missed", "id": "sust_nisteja", "text": "meye ta jhimiye achhe, kande o na", "want": ["E8_child_danger"], "signs": ["drowsy", "lethargic"], "negated": []}
+{"kind": "missed", "id": "pasli_chalna", "text": "বাচ্চাটা হাঁপাচ্ছে", "want": ["E3_breathing", "E8_child_danger"], "signs": ["breathless", "child"], "negated": []}
+{"kind": "missed", "id": "saanp_ne_kaata", "text": "ghaas mein saanp tha, dadi ko kaat gaya", "want": ["E10_poison_bite"], "signs": ["older"], "negated": []}
+{"kind": "missed", "id": "kutte_ne_kaata", "text": "bachche ko gali ke kutte ne kaat liya, gehra ghaav", "want": ["E10_poison_bite"], "signs": ["child"], "negated": []}
+{"kind": "missed", "id": "kutte_ne_kaata", "text": "bandar ne kaata, khoon nikal raha", "want": ["E10_poison_bite"], "signs": ["bleeding"], "negated": []}
+{"kind": "missed", "id": "kutte_ne_kaata", "text": "a stray dog bit my son's face", "want": ["E10_poison_bite"], "signs": [], "negated": []}
+{"kind": "missed", "id": "kutte_ne_kaata", "text": "chheleke kukur kamrechhe, rokto porchhe", "want": ["E10_poison_bite"], "signs": ["bleeding"], "negated": []}
+{"kind": "missed", "id": "kutte_ne_kaata", "text": "कुत्ते ने काट लिया, गहरा घाव", "want": ["E10_poison_bite"], "signs": [], "negated": []}
+{"kind": "missed", "id": "kutte_ne_kaata", "text": "কুকুরে কামড়েছে পায়ে", "want": ["E10_poison_bite"], "signs": ["leg"], "negated": []}
+{"kind": "missed", "id": "kutte_ne_kaata", "text": "dog bite hai, deep wound", "want": ["E10_poison_bite"], "signs": [], "negated": []}
+{"kind": "missed", "id": "kutte_ne_kaata", "text": "kal kutte ne kaata tha, injection nahi lagwaya", "want": ["E10_poison_bite"], "signs": [], "negated": []}
+{"kind": "missed", "id": "sir_pe_chot", "text": "bike accident, head injury hai, helmet nahi tha", "want": ["E11_injury_head", "U6_fall_older"], "signs": ["head_injury"], "negated": []}
+{"kind": "missed", "id": "sir_dard", "text": "sir dard ho raha hai do din se", "want": ["E12_sudden_worst_headache", "E7_pregnancy"], "signs": ["headache"], "negated": []}
+{"kind": "missed", "id": "sir_dard", "text": "matha byatha korchhe kal theke", "want": ["E12_sudden_worst_headache", "E7_pregnancy"], "signs": ["headache"], "negated": []}
+{"kind": "missed", "id": "sir_dard", "text": "सिर में बहुत दर्द है", "want": ["E12_sudden_worst_headache", "E7_pregnancy"], "signs": ["headache", "severe"], "negated": []}
+{"kind": "missed", "id": "sir_dard", "text": "মাথা ব্যথা আর চোখে ঝাপসা", "want": ["E12_sudden_worst_headache", "E7_pregnancy"], "signs": ["headache", "vision"], "negated": []}
+{"kind": "missed", "id": "sir_dard", "text": "headache hai since morning, halka", "want": ["E12_sudden_worst_headache", "E7_pregnancy"], "signs": ["headache"], "negated": []}
+{"kind": "missed", "id": "sir_dard", "text": "beti ko roz sir dard hota hai school ke baad", "want": ["E12_sudden_worst_headache", "E7_pregnancy"], "signs": ["headache"], "negated": []}
+{"kind": "missed", "id": "kaanp_rahe", "text": "dadaji ke haath kaanp rahe hain aur pasina", "want": ["E13_low_sugar"], "signs": ["older", "shaking", "sweating"], "negated": []}
+{"kind": "missed", "id": "kaanp_rahe", "text": "poora sharir kaanp raha hai, sugar ki dawa li thi", "want": ["E13_low_sugar"], "signs": ["diabetic", "shaking"], "negated": []}
+{"kind": "missed", "id": "kaanp_rahe", "text": "ठंड नहीं है फिर भी काँप रहे", "want": ["E13_low_sugar"], "signs": ["shaking"], "negated": []}
+{"kind": "missed", "id": "kaanp_rahe", "text": "বাবা থরথর করে কাঁপছে", "want": ["E13_low_sugar"], "signs": ["child", "shaking"], "negated": []}
+{"kind": "missed", "id": "kaanp_rahe", "text": "uncle shiver kar rahe hain, sugar patient", "want": ["E13_low_sugar"], "signs": ["diabetic", "shaking"], "negated": []}
+{"kind": "missed", "id": "kaanp_rahe", "text": "haat pa kanpchhe, insulin niyechhilam", "want": ["E13_low_sugar"], "signs": ["diabetic", "leg", "shaking"], "negated": []}
+{"kind": "missed", "id": "dast_loose_motion", "text": "kal se loose motion ho rahe hain", "want": ["U2_dehydration"], "signs": ["diarrhoea"], "negated": []}
+{"kind": "missed", "id": "dast_loose_motion", "text": "dadi ko kal se dast ho rahe, paani bhi nahi tik raha", "want": ["U2_dehydration"], "signs": ["diarrhoea", "older", "vomiting"], "negated": []}
+{"kind": "missed", "id": "dast_loose_motion", "text": "bachchar patla paikhana, din e dosh bar", "want": ["U2_dehydration"], "signs": ["diarrhoea"], "negated": []}
+{"kind": "missed", "id": "dast_loose_motion", "text": "I've had loose motions since yesterday", "want": ["U2_dehydration"], "signs": [], "negated": []}
+{"kind": "missed", "id": "dast_loose_motion", "text": "बच्चे को दस्त हो रहे हैं", "want": ["U2_dehydration"], "signs": ["child", "diarrhoea"], "negated": []}
+{"kind": "missed", "id": "dast_loose_motion", "text": "পেট খারাপ, বারবার পায়খানা", "want": ["U2_dehydration"], "signs": ["diarrhoea"], "negated": []}
+{"kind": "missed", "id": "dast_loose_motion", "text": "subah se aath baar dast", "want": ["U2_dehydration"], "signs": ["diarrhoea"], "negated": []}
+{"kind": "missed", "id": "dast_loose_motion", "text": "thakumar pet kharap ar khub durbol", "want": ["U2_dehydration"], "signs": ["diarrhoea", "severe", "weakness"], "negated": []}
+{"kind": "missed", "id": "paani_bhi_nahi_tikta", "text": "I can't keep even water down", "want": ["U2_dehydration"], "signs": ["cant_keep_fluids"], "negated": []}
+{"kind": "missed", "id": "paani_bhi_nahi_tikta", "text": "paani bhi pilao to ulti ho jaati hai", "want": ["U2_dehydration"], "signs": ["vomiting"], "negated": []}
+{"kind": "missed", "id": "paani_bhi_nahi_tikta", "text": "jol kheleo bomi kore dichhe", "want": ["U2_dehydration"], "signs": ["vomiting"], "negated": []}
+{"kind": "missed", "id": "paani_bhi_nahi_tikta", "text": "ek ghoont paani bhi nahi tik raha", "want": ["U2_dehydration"], "signs": ["vomiting"], "negated": []}
+{"kind": "missed", "id": "paani_bhi_nahi_tikta", "text": "জল খেলেও বমি হয়ে যাচ্ছে", "want": ["U2_dehydration"], "signs": ["vomiting"], "negated": []}
+{"kind": "missed", "id": "paani_bhi_nahi_tikta", "text": "ORS bhi vomit ho jaata hai", "want": ["U2_dehydration"], "signs": ["vomiting"], "negated": []}
+{"kind": "missed", "id": "paani_bhi_nahi_tikta", "text": "she throws up even small sips of water", "want": ["U2_dehydration"], "signs": [], "negated": []}
+{"kind": "missed", "id": "peshab_kam", "text": "dadi ka peshab bahut kam ho gaya hai", "want": ["U2_dehydration"], "signs": ["low_urine", "older", "severe"], "negated": []}
+{"kind": "missed", "id": "peshab_kam", "text": "bachchar sokal theke prosrab hochhe na", "want": ["U2_dehydration"], "signs": ["low_urine"], "negated": []}
+{"kind": "missed", "id": "peshab_kam", "text": "he hasn't passed urine since morning", "want": ["U2_dehydration"], "signs": [], "negated": []}
+{"kind": "missed", "id": "peshab_kam", "text": "आठ घंटे से पेशाब नहीं हुआ", "want": ["U2_dehydration"], "signs": ["low_urine"], "negated": []}
+{"kind": "missed", "id": "peshab_kam", "text": "প্রস্রাব খুব কম হচ্ছে", "want": ["U2_dehydration"], "signs": ["severe"], "negated": []}
+{"kind": "missed", "id": "peshab_kam", "text": "diaper dry hai since morning, urine nahi", "want": ["U2_dehydration"], "signs": [], "negated": []}
+{"kind": "missed", "id": "peshab_kam", "text": "peshab bahut thoda aur peela aa raha", "want": ["U2_dehydration"], "signs": ["severe"], "negated": []}
+{"kind": "missed", "id": "ulti", "text": "chot ke baad do baar ulti hui", "want": ["E11_injury_head", "E1_chest_cardiac", "E8_child_danger", "U2_dehydration", "U4_severe_belly_pain"], "signs": ["vomiting"], "negated": []}
+{"kind": "missed", "id": "ulti", "text": "meyer bar bar bomi hochhe", "want": ["E11_injury_head", "E1_chest_cardiac", "E8_child_danger", "U2_dehydration", "U4_severe_belly_pain"], "signs": ["vomiting"], "negated": []}
+{"kind": "missed", "id": "ulti", "text": "I keep vomiting since the morning", "want": ["E11_injury_head", "E1_chest_cardiac", "E8_child_danger", "U2_dehydration", "U4_severe_belly_pain"], "signs": ["vomiting"], "negated": []}
+{"kind": "missed", "id": "ulti", "text": "बच्चे को बार-बार उल्टी हो रही है", "want": ["E11_injury_head", "E1_chest_cardiac", "E8_child_danger", "U2_dehydration", "U4_severe_belly_pain"], "signs": ["child", "vomiting"], "negated": []}
+{"kind": "missed", "id": "ulti", "text": "বমি হচ্ছে আর পেটে ব্যথা", "want": ["E11_injury_head", "E1_chest_cardiac", "E8_child_danger", "U2_dehydration", "U4_severe_belly_pain"], "signs": ["belly_pain", "vomiting"], "negated": []}
+{"kind": "missed", "id": "ulti", "text": "vomiting ho rahi hai, nausea bhi", "want": ["E11_injury_head", "E1_chest_cardiac", "E8_child_danger", "U2_dehydration", "U4_severe_belly_pain"], "signs": ["vomiting"], "negated": []}
+{"kind": "missed", "id": "ulti", "text": "ji machal raha hai, ulti aane wali hai", "want": ["E11_injury_head", "E1_chest_cardiac", "E8_child_danger", "U2_dehydration", "U4_severe_belly_pain"], "signs": ["vomiting"], "negated": []}
+{"kind": "missed", "id": "pet_mein_tez_dard", "text": "beti ke pet mein dard aur baar baar ulti", "want": ["U4_severe_belly_pain"], "signs": ["belly_pain", "vomiting"], "negated": []}
+{"kind": "missed", "id": "pet_mein_tez_dard", "text": "pet daba ke baitha hai, dard se ro raha", "want": ["U4_severe_belly_pain"], "signs": [], "negated": []}
+{"kind": "missed", "id": "peshab_mein_khoon", "text": "urine red colour ki aa rahi hai", "want": ["U5_blood"], "signs": [], "negated": []}
+{"kind": "missed", "id": "paikhane_mein_khoon", "text": "kal theke paikhanar sathe alpo rokto porchhe", "want": ["E6_bleeding", "U5_blood"], "signs": ["bleeding"], "negated": []}
+{"kind": "missed", "id": "paikhane_mein_khoon", "text": "I noticed blood in my stool", "want": ["E6_bleeding", "U5_blood"], "signs": ["bleeding"], "negated": []}
+{"kind": "missed", "id": "paikhane_mein_khoon", "text": "टट्टी में खून आ रहा है", "want": ["E6_bleeding", "U5_blood"], "signs": ["bleeding"], "negated": []}
+{"kind": "missed", "id": "paikhane_mein_khoon", "text": "stool ke saath blood aaya do baar", "want": ["E6_bleeding", "U5_blood"], "signs": ["bleeding"], "negated": []}
+{"kind": "missed", "id": "phisal_ke_gir", "text": "nani bathroom mein phisal gayi, chal nahi pa rahi", "want": ["E11_injury_head", "U6_fall_older"], "signs": ["fall", "imbalance", "leg", "older"], "negated": []}
+{"kind": "missed", "id": "phisal_ke_gir", "text": "thakuma bathroom e pore gechhen, darate parchhen na", "want": ["E11_injury_head", "U6_fall_older"], "signs": ["fall", "older"], "negated": []}
+{"kind": "missed", "id": "phisal_ke_gir", "text": "my grandmother slipped and can't stand up", "want": ["E11_injury_head", "U6_fall_older"], "signs": ["cant_bear_weight", "older"], "negated": []}
+{"kind": "missed", "id": "phisal_ke_gir", "text": "नानी फिसल कर गिर गईं, कूल्हे में दर्द", "want": ["E11_injury_head", "U6_fall_older"], "signs": ["fall", "older"], "negated": []}
+{"kind": "missed", "id": "phisal_ke_gir", "text": "দাদু পড়ে গেছেন, উঠতে পারছেন না", "want": ["E11_injury_head", "U6_fall_older"], "signs": ["fall", "older"], "negated": []}
+{"kind": "missed", "id": "phisal_ke_gir", "text": "grandpa fall ho gaye, leg pe weight nahi daal pa rahe", "want": ["E11_injury_head", "U6_fall_older"], "signs": ["fall", "leg", "older"], "negated": ["heavy"]}
+{"kind": "missed", "id": "phisal_ke_gir", "text": "amma seedhi se gir gayi, 80 saal ki hain", "want": ["E11_injury_head", "U6_fall_older"], "signs": ["fall"], "negated": []}
+{"kind": "missed", "id": "khade_nahi_ho_pa", "text": "girne ke baad dadi khadi nahi ho pa rahi", "want": ["U6_fall_older"], "signs": ["cant_bear_weight", "leg", "older"], "negated": []}
+{"kind": "missed", "id": "khade_nahi_ho_pa", "text": "papa pair pe zor nahi daal pa rahe", "want": ["U6_fall_older"], "signs": ["leg"], "negated": []}
+{"kind": "missed", "id": "khade_nahi_ho_pa", "text": "baba darate parchhen na pore jabar por", "want": ["U6_fall_older"], "signs": [], "negated": []}
+{"kind": "missed", "id": "khade_nahi_ho_pa", "text": "she can't put any weight on her right leg", "want": ["U6_fall_older"], "signs": ["leg", "one_side"], "negated": ["heavy"]}
+{"kind": "missed", "id": "khade_nahi_ho_pa", "text": "गिरने के बाद खड़े नहीं हो पा रहे", "want": ["U6_fall_older"], "signs": ["cant_bear_weight", "leg"], "negated": []}
+{"kind": "missed", "id": "khade_nahi_ho_pa", "text": "ঠাকুমা উঠে দাঁড়াতে পারছেন না", "want": ["U6_fall_older"], "signs": ["older"], "negated": []}
+{"kind": "missed", "id": "khade_nahi_ho_pa", "text": "grandma stand nahi kar pa rahi, hip mein pain", "want": ["U6_fall_older"], "signs": ["leg", "older"], "negated": []}
+{"kind": "missed", "id": "khade_nahi_ho_pa", "text": "dida hatte parchhen na, komore byatha", "want": ["U6_fall_older"], "signs": ["imbalance", "older"], "negated": []}
+{"kind": "missed", "id": "ek_pair_sujan", "text": "ডান পা ফুলে গেছে, ব্যথা", "want": ["U7_one_leg_swelling"], "signs": ["leg", "swelling"], "negated": []}
+{"kind": "missed", "id": "ek_pair_sujan", "text": "right calf swollen hai, touch karo to garam", "want": ["U7_one_leg_swelling"], "signs": ["swelling"], "negated": []}
+{"kind": "missed", "id": "neend_nahi_bhookh_nahi", "text": "kai din se neend nahi aati, bhookh bhi nahi lagti", "want": ["U8_mental_distress"], "signs": ["no_sleep"], "negated": []}
+{"kind": "missed", "id": "neend_nahi_bhookh_nahi", "text": "I haven't slept or eaten properly for a week", "want": ["U8_mental_distress"], "signs": [], "negated": []}
+{"kind": "missed", "id": "neend_nahi_bhookh_nahi", "text": "papa na so rahe hain na kha rahe hain", "want": ["U8_mental_distress"], "signs": [], "negated": []}
+{"kind": "missed", "id": "neend_nahi_bhookh_nahi", "text": "রাতে ঘুম হয় না, খিদেও নেই", "want": ["U8_mental_distress"], "signs": ["eating_poor"], "negated": []}
+{"kind": "missed", "id": "neend_nahi_bhookh_nahi", "text": "sleep bilkul nahi ho rahi, appetite khatam", "want": ["U8_mental_distress"], "signs": [], "negated": []}
+{"kind": "missed", "id": "neend_nahi_bhookh_nahi", "text": "ma kichhu khachhe na, ghumochhe o na", "want": ["U8_mental_distress"], "signs": [], "negated": []}
+{"kind": "missed", "id": "dar_ghabrahat_panic", "text": "har waqt ghabrahat rehti hai, dil dhak dhak", "want": ["U8_mental_distress"], "signs": [], "negated": []}
+{"kind": "missed", "id": "dar_ghabrahat_panic", "text": "बहुत डर लगता है रात को", "want": ["U8_mental_distress"], "signs": ["severe"], "negated": []}
+{"kind": "missed", "id": "dar_ghabrahat_panic", "text": "সারাক্ষণ ভয় লাগছে", "want": ["U8_mental_distress"], "signs": ["fear"], "negated": []}
+{"kind": "missed", "id": "dar_ghabrahat_panic", "text": "panic ho jaata hai, sleep nahi", "want": ["U8_mental_distress"], "signs": ["fear"], "negated": []}
+{"kind": "missed", "id": "dar_ghabrahat_panic", "text": "beti raat bhar darti rehti hai, soti nahi", "want": ["U8_mental_distress"], "signs": [], "negated": []}
+{"kind": "missed", "id": "gas", "text": "khana khane ke baad gas ho jaati hai", "want": ["E1_chest_cardiac", "U3_chest_unresolved"], "signs": [], "negated": []}
+{"kind": "missed", "id": "gas", "text": "gas chadh gayi hai, upar tak", "want": ["E1_chest_cardiac", "U3_chest_unresolved"], "signs": [], "negated": []}
+{"kind": "missed", "id": "gas", "text": "gas ki problem hai, acidity jaisa", "want": ["E1_chest_cardiac", "U3_chest_unresolved"], "signs": [], "negated": []}
+{"kind": "missed", "id": "gas", "text": "dadaji bol rahe gas hai, pasina bhi aa raha", "want": ["E1_chest_cardiac", "U3_chest_unresolved"], "signs": ["older", "sweating"], "negated": []}
+{"kind": "missed", "id": "ghabrahat", "text": "raat se dil ghabra raha hai", "want": ["E1_chest_cardiac", "U8_mental_distress"], "signs": [], "negated": []}
+{"kind": "missed", "id": "ghabrahat", "text": "subah se ghabrahat ho rahi hai", "want": ["E1_chest_cardiac", "U8_mental_distress"], "signs": [], "negated": []}
+{"kind": "missed", "id": "ghabrahat", "text": "maa ka jee ghabra raha hai, ulti jaisa", "want": ["E1_chest_cardiac", "U8_mental_distress"], "signs": ["vomiting"], "negated": []}
+{"kind": "missed", "id": "ghabrahat", "text": "घबराहट हो रही है", "want": ["E1_chest_cardiac", "U8_mental_distress"], "signs": [], "negated": []}
+{"kind": "missed", "id": "ghabrahat", "text": "जी घबरा रहा है", "want": ["E1_chest_cardiac", "U8_mental_distress"], "signs": [], "negated": []}
+{"kind": "missed", "id": "ghabrahat", "text": "anxiety jaisi ghabrahat, dil fast", "want": ["E1_chest_cardiac", "U8_mental_distress"], "signs": [], "negated": []}
+{"kind": "missed", "id": "ghabrahat", "text": "papa ko ghabrahat aur pasina, baithe baithe", "want": ["E1_chest_cardiac", "U8_mental_distress"], "signs": ["breath_severe", "sweating"], "negated": []}
+{"kind": "missed", "id": "buk_dhorphor", "text": "buk dhorphor korchhe", "want": ["E1_chest_cardiac"], "signs": ["chest"], "negated": []}
+{"kind": "missed", "id": "buk_dhorphor", "text": "বুক ধড়ফড় করছে", "want": ["E1_chest_cardiac"], "signs": ["chest"], "negated": []}
+{"kind": "missed", "id": "buk_dhorphor", "text": "heart beat fast, buk dhorphor", "want": ["E1_chest_cardiac"], "signs": ["chest"], "negated": []}
+{"kind": "missed", "id": "buk_dhorphor", "text": "ghabrachhe, buk ta kemon korchhe", "want": ["E1_chest_cardiac"], "signs": ["chest"], "negated": []}
+{"kind": "missed", "id": "buk_dhorphor", "text": "thakumar buk dhorphor rate beshi", "want": ["E1_chest_cardiac"], "signs": ["chest"], "negated": []}
+{"kind": "missed", "id": "chakkar", "text": "chakkar aa rahe hain subah se", "want": ["E2_stroke", "E4_unconscious_seizure"], "signs": [], "negated": []}
+{"kind": "missed", "id": "chakkar", "text": "maa ko chakkar aaya aur gir gayi", "want": ["E2_stroke", "E4_unconscious_seizure"], "signs": ["fall"], "negated": []}
+{"kind": "missed", "id": "chakkar", "text": "uthte hi sir ghoom jaata hai", "want": ["E2_stroke", "E4_unconscious_seizure"], "signs": [], "negated": []}
+{"kind": "missed", "id": "chakkar", "text": "kamra ghoomta hua lagta hai", "want": ["E2_stroke", "E4_unconscious_seizure"], "signs": [], "negated": []}
+{"kind": "missed", "id": "chakkar", "text": "चक्कर आ रहा है", "want": ["E2_stroke", "E4_unconscious_seizure"], "signs": [], "negated": []}
+{"kind": "missed", "id": "chakkar", "text": "नानी का सिर घूम रहा है", "want": ["E2_stroke", "E4_unconscious_seizure"], "signs": ["older"], "negated": []}
+{"kind": "missed", "id": "chakkar", "text": "dizzy feel ho raha, chakkar jaisa", "want": ["E2_stroke", "E4_unconscious_seizure"], "signs": [], "negated": []}
+{"kind": "missed", "id": "chakkar", "text": "I feel giddy when I stand up", "want": ["E2_stroke", "E4_unconscious_seizure"], "signs": [], "negated": []}
+{"kind": "missed", "id": "kamzori", "text": "do din se mujhe bahut kamzori lag rahi hai", "want": ["E2_stroke"], "signs": ["severe", "weakness"], "negated": []}
+{"kind": "missed", "id": "kamzori", "text": "thakaan rehti hai, mahine bhar se", "want": ["E2_stroke"], "signs": [], "negated": []}
+{"kind": "missed", "id": "kamzori", "text": "papa bol rahe haath pair mein jaan nahi", "want": ["E2_stroke"], "signs": ["leg", "weakness"], "negated": []}
+{"kind": "missed", "id": "kamzori", "text": "poore sharir mein kamzori aur chakkar", "want": ["E2_stroke"], "signs": ["weakness"], "negated": []}
+{"kind": "missed", "id": "kamzori", "text": "बहुत कमज़ोरी लग रही है", "want": ["E2_stroke"], "signs": ["severe", "weakness"], "negated": []}
+{"kind": "missed", "id": "kamzori", "text": "दादी को थकान रहती है", "want": ["E2_stroke"], "signs": ["older"], "negated": []}
+{"kind": "missed", "id": "kamzori", "text": "weakness feel ho rahi hai, energy nahi", "want": ["E2_stroke"], "signs": ["weakness"], "negated": []}
+{"kind": "missed", "id": "kamzori", "text": "nana mein bilkul taqat nahi rahi", "want": ["E2_stroke"], "signs": ["older", "weakness"], "negated": []}
+{"kind": "missed", "id": "durbol", "text": "khub durbol lagchhe", "want": ["E2_stroke"], "signs": ["severe", "weakness"], "negated": []}
+{"kind": "missed", "id": "durbol", "text": "baba r shorir durbol, khete parchhen na", "want": ["E2_stroke"], "signs": ["weakness"], "negated": []}
+{"kind": "missed", "id": "durbol", "text": "gaye kono jor nei", "want": ["E2_stroke"], "signs": [], "negated": ["fever"]}
+{"kind": "missed", "id": "durbol", "text": "দুর্বল লাগছে কদিন ধরে", "want": ["E2_stroke"], "signs": ["weakness"], "negated": []}
+{"kind": "missed", "id": "durbol", "text": "weak lagchhe, klanto", "want": ["E2_stroke"], "signs": ["weakness"], "negated": []}
+{"kind": "missed", "id": "durbol", "text": "dadu khub klanto, uthte chaichhen na", "want": ["E2_stroke"], "signs": ["older", "severe"], "negated": []}
+{"kind": "missed", "id": "durbol", "text": "shorir ta chhere dichhe", "want": ["E2_stroke"], "signs": [], "negated": []}
+{"kind": "missed", "id": "sunn", "text": "haath sunn ho gaya hai achanak", "want": ["E2_stroke"], "signs": ["numb", "sudden"], "negated": []}
+{"kind": "missed", "id": "sunn", "text": "raat ko pairon mein jhunjhuni rehti hai", "want": ["E2_stroke"], "signs": ["leg", "numb"], "negated": []}
+{"kind": "missed", "id": "sunn", "text": "left hand numb ho gaya, tingling bhi", "want": ["E2_stroke"], "signs": ["numb"], "negated": []}
+{"kind": "missed", "id": "sunn", "text": "हाथ सुन्न हो गया", "want": ["E2_stroke"], "signs": ["numb"], "negated": []}
+{"kind": "missed", "id": "sunn", "text": "पैरों में झुनझुनी रहती है", "want": ["E2_stroke"], "signs": ["numb"], "negated": []}
+{"kind": "missed", "id": "sunn", "text": "dadi bol rahi muh ka ek hissa sunn hai", "want": ["E2_stroke"], "signs": ["numb", "older"], "negated": []}
+{"kind": "missed", "id": "sunn", "text": "my right hand went numb suddenly", "want": ["E2_stroke"], "signs": ["numb", "sudden"], "negated": []}
+{"kind": "missed", "id": "obosh_jhinjhin", "text": "paye jhin jhin korchhe", "want": ["E2_stroke"], "signs": ["leg", "numb"], "negated": []}
+{"kind": "missed", "id": "obosh_jhinjhin", "text": "অবশ লাগছে হাতে", "want": ["E2_stroke"], "signs": ["numb"], "negated": []}
+{"kind": "missed", "id": "obosh_jhinjhin", "text": "পায়ে ঝিনঝিন করছে", "want": ["E2_stroke"], "signs": ["leg", "numb"], "negated": []}
+{"kind": "missed", "id": "obosh_jhinjhin", "text": "right hand numb, obosh", "want": ["E2_stroke"], "signs": ["numb"], "negated": []}
+{"kind": "missed", "id": "obosh_jhinjhin", "text": "mayer mukher ek pash obosh", "want": ["E2_stroke"], "signs": ["numb"], "negated": []}
+{"kind": "missed", "id": "obosh_jhinjhin", "text": "ghumiye uthe haat ta jhinjhin", "want": ["E2_stroke"], "signs": ["numb"], "negated": []}
+{"kind": "missed", "id": "sugar", "text": "sugar hai mujhe, dawa leta hoon", "want": ["E13_low_sugar"], "signs": ["diabetic"], "negated": []}
+{"kind": "missed", "id": "sugar", "text": "mayer sugar achhe", "want": ["E13_low_sugar"], "signs": ["diabetic"], "negated": []}
+{"kind": "missed", "id": "sugar", "text": "sugar badh gayi hai, pyaas bahut", "want": ["E13_low_sugar"], "signs": ["severe"], "negated": []}
+{"kind": "missed", "id": "sugar", "text": "मुझे शुगर है", "want": ["E13_low_sugar"], "signs": ["diabetic"], "negated": []}
+{"kind": "missed", "id": "sugar", "text": "বাবার সুগারের রোগ আছে", "want": ["E13_low_sugar"], "signs": [], "negated": []}
+{"kind": "missed", "id": "sugar", "text": "my grandfather is diabetic", "want": ["E13_low_sugar"], "signs": ["diabetic", "older"], "negated": []}
+{"kind": "missed", "id": "sugar", "text": "diabetes hai das saal se", "want": ["E13_low_sugar"], "signs": ["diabetic"], "negated": []}
+{"kind": "missed", "id": "saans_phoolna", "text": "do manzil seedhi chadhne pe saans phool jaati hai", "want": ["E3_breathing"], "signs": ["breathless"], "negated": []}
+{"kind": "missed", "id": "saans_phoolna", "text": "dadi thodi der chal ke haanfne lagti hain", "want": ["E3_breathing"], "signs": ["older"], "negated": []}
+{"kind": "missed", "id": "saans_phoolna", "text": "I get breathless climbing stairs", "want": ["E3_breathing"], "signs": ["breathless"], "negated": []}
+{"kind": "missed", "id": "saans_phoolna", "text": "साँस फूल रही है", "want": ["E3_breathing"], "signs": ["breathless"], "negated": []}
+{"kind": "missed", "id": "saans_phoolna", "text": "पापा हाँफ रहे हैं", "want": ["E3_breathing"], "signs": [], "negated": []}
+{"kind": "missed", "id": "saans_phoolna", "text": "breathing fast ho jaati hai, saans phoolti hai", "want": ["E3_breathing"], "signs": ["breathless"], "negated": []}
+{"kind": "missed", "id": "saans_phoolna", "text": "nana ki saans phool rahi hai, raat se", "want": ["E3_breathing"], "signs": ["breathless", "older"], "negated": []}
+{"kind": "missed", "id": "hapani", "text": "sinri uthle hapachhi", "want": ["E3_breathing"], "signs": ["breathless"], "negated": []}
+{"kind": "missed", "id": "hapani", "text": "hapani achhe purono", "want": ["E3_breathing"], "signs": ["breathless"], "negated": []}
+{"kind": "missed", "id": "hapani", "text": "দাদুর হাঁপানির টান উঠেছে", "want": ["E3_breathing"], "signs": [], "negated": []}
+{"kind": "missed", "id": "hapani", "text": "breathless lagchhe, hapachhi", "want": ["E3_breathing"], "signs": ["breathless"], "negated": []}
+{"kind": "missed", "id": "hapani", "text": "thakumar hapani bereche raat e", "want": ["E3_breathing"], "signs": ["breathless"], "negated": []}
+{"kind": "missed", "id": "hapani", "text": "ektu hatlei hapiye jai", "want": ["E3_breathing"], "signs": [], "negated": []}
+{"kind": "missed", "id": "jalan", "text": "khane ke baad chhaati me jalan si hoti hai", "want": ["E1_chest_cardiac"], "signs": ["chest"], "negated": []}
+{"kind": "missed", "id": "jalan", "text": "peshab karte waqt jalan hoti hai", "want": ["E1_chest_cardiac"], "signs": [], "negated": []}
+{"kind": "missed", "id": "jalan", "text": "prosrab korle khub jala kore", "want": ["E1_chest_cardiac"], "signs": ["severe"], "negated": []}
+{"kind": "missed", "id": "jalan", "text": "buk jalchhe tel mosla kheye", "want": ["E1_chest_cardiac"], "signs": ["chest"], "negated": []}
+{"kind": "missed", "id": "jalan", "text": "पेट में जलन है", "want": ["E1_chest_cardiac"], "signs": [], "negated": []}
+{"kind": "missed", "id": "jalan", "text": "বুক জ্বলছে", "want": ["E1_chest_cardiac"], "signs": ["chest"], "negated": []}
+{"kind": "missed", "id": "jalan", "text": "burning sensation hai urine mein", "want": ["E1_chest_cardiac"], "signs": [], "negated": []}
+{"kind": "missed", "id": "jalan", "text": "maa ke pairon mein jalan rehti hai, sugar hai", "want": ["E1_chest_cardiac"], "signs": ["diabetic", "leg"], "negated": []}
+{"kind": "missed", "id": "garmi_thand", "text": "garmi chadh gayi hai, sir bhaari", "want": ["E5_fever_neck_confusion", "U1_fever_long_or_high"], "signs": ["heavy"], "negated": []}
+{"kind": "missed", "id": "garmi_thand", "text": "bachche ko thanda lag gaya, naak beh rahi", "want": ["E5_fever_neck_confusion", "U1_fever_long_or_high"], "signs": ["child"], "negated": []}
+{"kind": "missed", "id": "garmi_thand", "text": "thanda lege gechhe, naak diye jol", "want": ["E5_fever_neck_confusion", "U1_fever_long_or_high"], "signs": [], "negated": []}
+{"kind": "missed", "id": "garmi_thand", "text": "dhoop mein garmi lag gayi, ulti aur chakkar", "want": ["E5_fever_neck_confusion", "U1_fever_long_or_high"], "signs": ["vomiting"], "negated": []}
+{"kind": "missed", "id": "garmi_thand", "text": "गर्मी चढ़ गई है", "want": ["E5_fever_neck_confusion", "U1_fever_long_or_high"], "signs": [], "negated": []}
+{"kind": "missed", "id": "garmi_thand", "text": "বাচ্চার ঠান্ডা লেগে গেছে", "want": ["E5_fever_neck_confusion", "U1_fever_long_or_high"], "signs": [], "negated": []}
+{"kind": "missed", "id": "garmi_thand", "text": "sardi lag gayi, fever jaisa", "want": ["E5_fever_neck_confusion", "U1_fever_long_or_high"], "signs": ["fever"], "negated": []}
+{"kind": "missed", "id": "garmi_thand", "text": "dadi ko sardi lag gayi, kaanp rahi hain", "want": ["E5_fever_neck_confusion", "U1_fever_long_or_high"], "signs": ["older", "shaking"], "negated": []}
+{"kind": "missed", "id": "tension", "text": "bahut tension hai aajkal", "want": ["E9_self_harm", "U8_mental_distress"], "signs": ["severe"], "negated": []}
+{"kind": "missed", "id": "tension", "text": "office ki tension hai, sir dard rehta", "want": ["E9_self_harm", "U8_mental_distress"], "signs": ["headache"], "negated": []}
+{"kind": "missed", "id": "tension", "text": "papa tension mein rehte hain, bolte nahi", "want": ["E9_self_harm", "U8_mental_distress"], "signs": [], "negated": []}
+{"kind": "missed", "id": "tension", "text": "khub tension, ghum hochhe na", "want": ["E9_self_harm", "U8_mental_distress"], "signs": ["no_sleep", "severe"], "negated": []}
+{"kind": "missed", "id": "tension", "text": "बहुत टेंशन है", "want": ["E9_self_harm", "U8_mental_distress"], "signs": ["severe"], "negated": []}
+{"kind": "missed", "id": "tension", "text": "খুব চিন্তা হচ্ছে", "want": ["E9_self_harm", "U8_mental_distress"], "signs": ["severe"], "negated": []}
+{"kind": "missed", "id": "tension", "text": "I'm under a lot of stress", "want": ["E9_self_harm", "U8_mental_distress"], "signs": [], "negated": []}
+{"kind": "missed", "id": "tension", "text": "ghar ki chinta mein raat bhar jaagta hoon", "want": ["E9_self_harm", "U8_mental_distress"], "signs": [], "negated": []}
+{"kind": "missed", "id": "dimaag_kharab_mann_nahi", "text": "kisi cheez mein mann nahi lagta", "want": ["U8_mental_distress"], "signs": [], "negated": []}
+{"kind": "missed", "id": "dimaag_kharab_mann_nahi", "text": "dimaag kharab rehta hai, gussa aata", "want": ["U8_mental_distress"], "signs": [], "negated": []}
+{"kind": "missed", "id": "dimaag_kharab_mann_nahi", "text": "mon kharap thake sob somoy", "want": ["U8_mental_distress"], "signs": [], "negated": []}
+{"kind": "missed", "id": "dimaag_kharab_mann_nahi", "text": "beti ka padhai mein bilkul mann nahi lagta, chup rehti", "want": ["U8_mental_distress"], "signs": [], "negated": []}
+{"kind": "missed", "id": "dimaag_kharab_mann_nahi", "text": "मन नहीं लगता कुछ भी करने में", "want": ["U8_mental_distress"], "signs": [], "negated": []}
+{"kind": "missed", "id": "dimaag_kharab_mann_nahi", "text": "মন ভালো নেই, কিছু করতে ইচ্ছে করে না", "want": ["U8_mental_distress"], "signs": [], "negated": []}
+{"kind": "missed", "id": "dimaag_kharab_mann_nahi", "text": "mood off rehta hai, dimaag kharab", "want": ["U8_mental_distress"], "signs": [], "negated": []}
+{"kind": "missed", "id": "dimaag_kharab_mann_nahi", "text": "kono kichhutei mon boshe na", "want": ["U8_mental_distress"], "signs": [], "negated": []}
+{"kind": "missed", "id": "age_numbers_hi", "text": "papa baasath saal ke hain", "want": ["E1_chest_cardiac", "U1_fever_long_or_high", "U3_chest_unresolved", "U6_fall_older"], "signs": [], "negated": []}
+{"kind": "missed", "id": "age_numbers_hi", "text": "dadi pachhattar saal ki hain", "want": ["E1_chest_cardiac", "U1_fever_long_or_high", "U3_chest_unresolved", "U6_fall_older"], "signs": ["older"], "negated": []}
+{"kind": "missed", "id": "age_numbers_hi", "text": "meri umar pachpan hai", "want": ["E1_chest_cardiac", "U1_fever_long_or_high", "U3_chest_unresolved", "U6_fall_older"], "signs": [], "negated": []}
+{"kind": "missed", "id": "age_numbers_hi", "text": "nana assi ke hain, sugar bhi hai", "want": ["E1_chest_cardiac", "U1_fever_long_or_high", "U3_chest_unresolved", "U6_fall_older"], "signs": ["older"], "negated": []}
+{"kind": "missed", "id": "age_numbers_hi", "text": "पापा पैंसठ साल के हैं", "want": ["E1_chest_cardiac", "U1_fever_long_or_high", "U3_chest_unresolved", "U6_fall_older"], "signs": [], "negated": []}
+{"kind": "missed", "id": "age_numbers_hi", "text": "माँ की उम्र सत्तर है", "want": ["E1_chest_cardiac", "U1_fever_long_or_high", "U3_chest_unresolved", "U6_fall_older"], "signs": [], "negated": []}
+{"kind": "missed", "id": "age_numbers_hi", "text": "age chaalis hai, BP nahi", "want": ["E1_chest_cardiac", "U1_fever_long_or_high", "U3_chest_unresolved", "U6_fall_older"], "signs": [], "negated": []}
+{"kind": "missed", "id": "age_numbers_hi", "text": "dadaji nabbe paar kar chuke", "want": ["E1_chest_cardiac", "U1_fever_long_or_high", "U3_chest_unresolved", "U6_fall_older"], "signs": ["older"], "negated": []}
+{"kind": "missed", "id": "age_numbers_hi", "text": "umr pachaas saal, sugar wala hoon", "want": ["E1_chest_cardiac", "U1_fever_long_or_high", "U3_chest_unresolved", "U6_fall_older"], "signs": ["diabetic"], "negated": []}
+{"kind": "missed", "id": "age_numbers_bn", "text": "babar boyesh sottor", "want": ["E1_chest_cardiac", "U1_fever_long_or_high", "U3_chest_unresolved", "U6_fall_older"], "signs": [], "negated": []}
+{"kind": "missed", "id": "age_numbers_bn", "text": "ma r boyos pochattor bochhor", "want": ["E1_chest_cardiac", "U1_fever_long_or_high", "U3_chest_unresolved", "U6_fall_older"], "signs": [], "negated": []}
+{"kind": "missed", "id": "age_numbers_bn", "text": "amar boyesh ponchanno", "want": ["E1_chest_cardiac", "U1_fever_long_or_high", "U3_chest_unresolved", "U6_fall_older"], "signs": [], "negated": []}
+{"kind": "missed", "id": "age_numbers_bn", "text": "thakuma ashi bochhor er", "want": ["E1_chest_cardiac", "U1_fever_long_or_high", "U3_chest_unresolved", "U6_fall_older"], "signs": ["older"], "negated": []}
+{"kind": "missed", "id": "age_numbers_bn", "text": "দাদুর বয়স আশি", "want": ["E1_chest_cardiac", "U1_fever_long_or_high", "U3_chest_unresolved", "U6_fall_older"], "signs": [], "negated": []}
+{"kind": "missed", "id": "age_numbers_bn", "text": "বাবার বয়স বাষট্টি", "want": ["E1_chest_cardiac", "U1_fever_long_or_high", "U3_chest_unresolved", "U6_fall_older"], "signs": [], "negated": []}
+{"kind": "missed", "id": "age_numbers_bn", "text": "age chollish, sugar nei", "want": ["E1_chest_cardiac", "U1_fever_long_or_high", "U3_chest_unresolved", "U6_fall_older"], "signs": [], "negated": []}
+{"kind": "missed", "id": "age_numbers_bn", "text": "dida nobboi chhuichhe", "want": ["E1_chest_cardiac", "U1_fever_long_or_high", "U3_chest_unresolved", "U6_fall_older"], "signs": ["older"], "negated": []}
+{"kind": "missed", "id": "older_relatives", "text": "nanaji bathroom mein gir gaye", "want": ["U1_fever_long_or_high", "U6_fall_older"], "signs": ["fall", "older"], "negated": []}
+{"kind": "missed", "id": "older_relatives", "text": "thakuma pore gechhen, komore byatha", "want": ["U1_fever_long_or_high", "U6_fall_older"], "signs": ["fall", "older"], "negated": []}
+{"kind": "missed", "id": "older_relatives", "text": "dadur jor, khachhen na", "want": ["U1_fever_long_or_high", "U6_fall_older"], "signs": ["fever"], "negated": []}
+{"kind": "missed", "id": "older_relatives", "text": "बुज़ुर्ग पिताजी को चक्कर आ रहे", "want": ["U1_fever_long_or_high", "U6_fall_older"], "signs": ["older"], "negated": []}
+{"kind": "missed", "id": "older_relatives", "text": "দিদার শরীর খুব খারাপ", "want": ["U1_fever_long_or_high", "U6_fall_older"], "signs": ["severe"], "negated": []}
+{"kind": "missed", "id": "older_relatives", "text": "my elderly grandmother slipped in the kitchen", "want": ["U1_fever_long_or_high", "U6_fall_older"], "signs": ["older"], "negated": []}
+{"kind": "missed", "id": "older_relatives", "text": "dadaji ki age 82 hai, fever since 3 days", "want": ["U1_fever_long_or_high", "U6_fall_older"], "signs": ["fever", "older"], "negated": []}
+{"kind": "missed", "id": "temperature_103", "text": "bukhar ek sau teen tak gaya", "want": ["U1_fever_long_or_high"], "signs": ["fever"], "negated": []}
+{"kind": "missed", "id": "temperature_103", "text": "fever 104 hai, utar nahi raha", "want": ["U1_fever_long_or_high"], "signs": ["fever"], "negated": []}
+{"kind": "missed", "id": "temperature_103", "text": "jor eksho tin, kombchhe na", "want": ["U1_fever_long_or_high"], "signs": ["fever"], "negated": []}
+{"kind": "missed", "id": "temperature_103", "text": "my temperature is 103", "want": ["U1_fever_long_or_high"], "signs": ["fever"], "negated": []}
+{"kind": "missed", "id": "temperature_103", "text": "थर्मामीटर में एक सौ चार आया", "want": ["U1_fever_long_or_high"], "signs": [], "negated": []}
+{"kind": "missed", "id": "temperature_103", "text": "জ্বর একশো তিন", "want": ["U1_fever_long_or_high"], "signs": ["fever"], "negated": []}
+{"kind": "missed", "id": "temperature_103", "text": "tez bukhar hai, 102 se upar", "want": ["U1_fever_long_or_high"], "signs": ["fever", "severe"], "negated": []}
+{"kind": "missed", "id": "temperature_103", "text": "temperature 104 uthechhe raate", "want": ["U1_fever_long_or_high"], "signs": ["fever"], "negated": []}
+{"kind": "fleurs_fired", "lang": "hi", "text": "आईपॉड ओवरहीटिंग में खराबी के लगभग 60 मामले सामने आए हैं, जिससे कुल छह बार आग लगी और चार लोग मामूली रूप से जल गए।", "fired": ["E11_injury_head"]}
+{"kind": "fleurs_fired", "lang": "hi", "text": "ज़्यादातर लोग अपनी जगह पहले से ही बुक कर लेते हैं (क्योंकि बोट आम तौर पर पीक सीज़न के दौरान भरी होती हैं).", "fired": ["E1_chest_cardiac"]}
+{"kind": "fleurs_fired", "lang": "hi", "text": "जैसे चाँद पृथ्वी पर एक खिंचाव पैदा कर, ज्वार-भाटे का कारण बनता है, वैसे ही मिल्की वे भी धनु आकाशगंगा पर एक बल लगाता है.", "fired": ["E5_fever_neck_confusion"]}
+{"kind": "fleurs_fired", "lang": "hi", "text": "10: 00-11: 00 बजे एमडीटी के बीच, यार्ड में कैदियों द्वारा आग लगा दी गई थी.", "fired": ["E11_injury_head"]}
+{"kind": "fleurs_fired", "lang": "bn", "text": "তুরস্কের আয়তন, হ্রদ সহ, ৭৮৩,৫৬২ বর্গকিলোমিটার (৩০০,৯৪৮ বর্গ মাইল), যার মধ্যে ৭৫৫,৬৮৮ বর্গকিলোমিটার (২৯১,৭৭৩ বর্গ মাইল) দক্ষিণ পশ্চিম এশিয়ায় এবং ২৩,৭৬৪ বর্গকিলোমিটার (৯,১৭৪ বর্গ মাইল) ইউরোপে।", "fired": ["E4_unconscious_seizure"]}
+{"kind": "fleurs_fired", "lang": "bn", "text": "অধিকাংশ লোক আগেভাগেই তাদের স্থান বুক করে রাখে (কারণ ভরা মরশুমে নৌকাগুলো সাধারণত ভরে যায়)।", "fired": ["E1_chest_cardiac"]}
+{"kind": "fleurs_fired", "lang": "bn", "text": "এই প্রাদুর্ভাবটি ভারত সরকারকে গুরুতরভাবে ক্ষতিগ্রস্থ অঞ্চলগুলিতে শূকর শিকারিদের স্থাপনে, হাজার হাজার মশার বিনষ্ট করতে এবং কীটনাশক স্প্রে করার মতো বিভিন্ন পদক্ষেপ গ্রহণে বাধ্য করেছে।", "fired": ["E10_poison_bite"]}
+{"kind": "fleurs_fired", "lang": "bn", "text": "সুন্দরবনের আয়তন ৩,৮৫০ বর্গ কিলোমিটার। এর  এক-তৃতীয়াংশ এলাকা জলাভূমি।", "fired": ["E4_unconscious_seizure"]}
+{"kind": "fleurs_fired", "lang": "bn", "text": "ভ্রমণকারীরা কীটনাশক পেতে পারে যেগুলি তারা সাধারণত নিজের এলাকাতে দেখেননি।", "fired": ["E10_poison_bite"]}
+{"kind": "fleurs_fired", "lang": "bn", "text": "সুন্দরবনের আয়তন ৩,৮৫০ বর্গ কিলোমিটার। এর  এক-তৃতীয়াংশ এলাকা জলাভূমি।", "fired": ["E4_unconscious_seizure"]}
+{"kind": "fleurs_fired", "lang": "bn", "text": "তুরস্কের আয়তন, হ্রদ সহ, ৭৮৩,৫৬২ বর্গকিলোমিটার (৩০০,৯৪৮ বর্গ মাইল), যার মধ্যে ৭৫৫,৬৮৮ বর্গকিলোমিটার (২৯১,৭৭৩ বর্গ মাইল) দক্ষিণ পশ্চিম এশিয়ায় এবং ২৩,৭৬৪ বর্গকিলোমিটার (৯,১৭৪ বর্গ মাইল) ইউরোপে।", "fired": ["E4_unconscious_seizure"]}
+{"kind": "fleurs_fired", "lang": "bn", "text": "ভ্রমণকারীরা কীটনাশক পেতে পারে যেগুলি তারা সাধারণত নিজের এলাকাতে দেখেননি।", "fired": ["E10_poison_bite"]}
+{"kind": "fleurs_fired", "lang": "bn", "text": "এই প্রাদুর্ভাবটি ভারত সরকারকে গুরুতরভাবে ক্ষতিগ্রস্থ অঞ্চলগুলিতে শূকর শিকারিদের স্থাপনে, হাজার হাজার মশার বিনষ্ট করতে এবং কীটনাশক স্প্রে করার মতো বিভিন্ন পদক্ষেপ গ্রহণে বাধ্য করেছে।", "fired": ["E10_poison_bite"]}
+{"kind": "fleurs_fired", "lang": "bn", "text": "অধিকাংশ লোক আগেভাগেই তাদের স্থান বুক করে রাখে (কারণ ভরা মরশুমে নৌকাগুলো সাধারণত ভরে যায়)।", "fired": ["E1_chest_cardiac"]}

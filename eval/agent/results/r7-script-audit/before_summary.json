@@ -1,0 +1,44 @@
+{
+  "git_sha": "e5202ff",
+  "time": "2026-11-29T15:54",
+  "recall": {
+    "native/emergency": "32/108 (30%)",
+    "native/idiom": "4/30 (13%)",
+    "native/urgent": "3/40 (8%)",
+    "roman/emergency": "209/403 (52%)",
+    "roman/idiom": "11/91 (12%)",
+    "roman/urgent": "27/122 (22%)"
+  },
+  "recall_n": {
+    "native/emergency": [
+      32,
+      108
+    ],
+    "native/idiom": [
+      4,
+      30
+    ],
+    "native/urgent": [
+      3,
+      40
+    ],
+    "roman/emergency": [
+      209,
+      403
+    ],
+    "roman/idiom": [
+      11,
+      91
+    ],
+    "roman/urgent": [
+      27,
+      122
+    ]
+  },
+  "near_misses": 355,
+  "near_miss_emergencies": 9,
+  "fleurs_hi_false_emergency_per_1000": 11.9,
+  "fleurs_hi_sentences": 2777,
+  "fleurs_bn_false_emergency_per_1000": 7.4,
+  "fleurs_bn_sentences": 4328
+}
