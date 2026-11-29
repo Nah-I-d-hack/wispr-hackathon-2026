@@ -445,7 +445,7 @@ def build(scenes: list[int]) -> None:
         nar = work / f"{name}_nar.mp3"
         import edge_tts
         asyncio.run(edge_tts.Communicate(narration, voice).save(str(nar)))
-        dur = max(min_dur, ffprobe_dur(nar) + 1.5)
+        dur = max(min_dur, ffprobe_dur(nar) + 0.7)
         txt = work / f"{name}.ass"
         ev = []
         y = 250
@@ -456,7 +456,7 @@ def build(scenes: list[int]) -> None:
         txt.write_text(ASS_HEAD + "\n".join(ev) + "\n", encoding="utf-8")
         out = work / f"{name}.mp4"
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", f"color=c=0x0b3d30:s={W}x{H}:r=30:d={dur:.2f}",
-                        "-i", str(nar), "-filter_complex", f"[0]ass={txt.name}[v];[1]adelay=600,apad,aresample={SR}[a]",
+                        "-i", str(nar), "-filter_complex", f"[0]ass={txt.name}[v];[1]adelay=300,apad,aresample={SR}[a]",
                         "-map", "[v]", "-map", "[a]", "-t", f"{dur:.2f}", *ENC, str(out)], cwd=work, check=True)
         return out, dur
 
@@ -591,7 +591,7 @@ def build(scenes: list[int]) -> None:
                                     (30, "DDDDDD", "Next: a phone number anyone can dial."),
                                     (22, "BBBBBB", DISCLOSURE2),
                                     (22, "BBBBBB", "India Runs on Voice · Healthcare track · Round 2")],
-                          "Bolo starts with one command and no API keys. Next: a phone number anyone can dial.", 9)
+                          "Bolo starts with one command and no API keys. Next: a phone number anyone can dial.", 7)
     parts.append(close)
     lst = work / "concat.txt"
     lst.write_text("".join(f"file '{p.name}'\n" for p in parts), encoding="utf-8")
