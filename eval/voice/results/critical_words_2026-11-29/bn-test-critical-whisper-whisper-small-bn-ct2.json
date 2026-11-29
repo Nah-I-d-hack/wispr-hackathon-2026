@@ -1,0 +1,23 @@
+{
+  "inputs": {
+    "dataset": "google/fleurs (CC BY 4.0)",
+    "lang": "bn",
+    "split": "test",
+    "config": "critical",
+    "phone_line": false,
+    "hints": 124,
+    "words": "data/asr_critical_words_v1.jsonl",
+    "negatives": 60
+  },
+  "engine": "whisper-whisper-small-bn-ct2",
+  "git_sha": "5d71600",
+  "time": "2026-11-29T10:53",
+  "clips": 77,
+  "clips_with_critical_word": 17,
+  "critical_words_spoken": 17,
+  "recall": 0.176,
+  "false_hits": 2,
+  "false_hits_per_100_clips": 2.6,
+  "wer": 0.554,
+  "cer": 0.322
+}

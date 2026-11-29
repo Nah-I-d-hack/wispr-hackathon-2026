@@ -38,15 +38,25 @@ def _indic_stt(pcm: bytes, lang: str, hints: list[str], prompt: str) -> dict:
     return {"text": (text or "").strip(), "language": lang}
 
 
-@lru_cache(maxsize=1)
-def _whisper():
+def whisper_model(lang: str) -> str:
+    """Per-language model: WHISPER_MODEL_HI / WHISPER_MODEL_BN (e.g. an open Hindi or Bengali fine-tune converted to
+    CTranslate2 by deploy/convert_models.py, see docs/SPIKE.md), else WHISPER_MODEL, else multilingual small."""
+    return os.environ.get(f"WHISPER_MODEL_{lang.upper()}") or os.environ.get("WHISPER_MODEL", "small")
+
+
+@lru_cache(maxsize=4)
+def _whisper(name: str | None = None):
     from faster_whisper import WhisperModel
-    return WhisperModel(os.environ.get("WHISPER_MODEL", "small"), device=os.environ.get("WHISPER_DEVICE", "cpu"),
+    return WhisperModel(name or whisper_model(""), device=os.environ.get("WHISPER_DEVICE", "cpu"),
                         compute_type=os.environ.get("WHISPER_COMPUTE", "int8"))
 
 
 def warm_up() -> None:
-    {"whisper": _whisper, "indicconformer": _indic}.get(engine_name(), lambda: None)()
+    if engine_name() == "whisper":
+        for name in {whisper_model(l) for l in ("hi", "bn", "en")}:
+            _whisper(name)
+    elif engine_name() == "indicconformer":
+        _indic()
 
 
 def _whisper_stt(pcm: bytes, lang: str, hints: list[str], prompt: str) -> dict:
@@ -60,12 +70,20 @@ def _whisper_stt(pcm: bytes, lang: str, hints: list[str], prompt: str) -> dict:
         pass
     # initial_prompt biases decoding towards the agent's question and the symptom phrases (Whisper's "hints").
     ip = " ".join(([prompt] if prompt else []) + hints[:40])[:800] or None
+    # The Hindi/Bengali fine-tunes do best with no prompt: on FLEURS test, hints gave the same recall plus false
+    # critical words (one clip looped "दौरा दौरा ..." from the prompt). WHISPER_FT_HINTS=1 turns them back on.
+    if os.environ.get(f"WHISPER_MODEL_{lang.upper()}") and os.environ.get("WHISPER_FT_HINTS") != "1":
+        ip = None
     secs = len(audio) / RATE
+    model = _whisper(whisper_model(lang))
     # temperature 0 only (no fallback re-decodes) and a token cap tied to the audio length: Whisper otherwise
-    # loops on imperfect audio, which cost 27 s and an empty transcript on a 4 s call turn.
-    segs, info = _whisper().transcribe(audio, language=WHISPER_LANG.get(lang), beam_size=1, vad_filter=False,
-                                       initial_prompt=ip, condition_on_previous_text=False, temperature=0.0,
-                                       max_new_tokens=min(220, int(secs * 18) + 16))
+    # loops on imperfect audio, which cost 27 s and an empty transcript on a 4 s call turn. Devanagari and Bengali
+    # take many more tokens per second than English (18/s truncated 31 of 70 FLEURS Hindi clips), so 40/s, kept
+    # inside Whisper's 448-token window together with the prompt (faster-whisper keeps at most 223 prompt tokens).
+    plen = min(223, len(model.hf_tokenizer.encode(" " + ip.strip()).ids)) + 4 if ip else 3
+    segs, info = model.transcribe(audio, language=WHISPER_LANG.get(lang), beam_size=1, vad_filter=False,
+                                  initial_prompt=ip, condition_on_previous_text=False, temperature=0.0,
+                                  max_new_tokens=max(16, min(444 - plen, int(secs * 40) + 32)))
     segs = list(segs)
     text = " ".join(s.text.strip() for s in segs).strip()
     return {"text": text, "language": info.language or lang, **_whisper_confidence(segs, info)}
@@ -111,7 +129,7 @@ def stt(pcm: bytes, lang: str, hints: list[str] | None = None, prompt: str = "")
     name = engine_name()
     t0 = time.perf_counter()
     out = ENGINES[name](pcm, lang, hints or [], prompt)
-    label = {"whisper": f"whisper-{os.environ.get('WHISPER_MODEL', 'small')}",
+    label = {"whisper": f"whisper-{os.path.basename(whisper_model(lang).rstrip('/'))}",
              "indicconformer": f"indicconformer-600m-{os.environ.get('INDIC_DECODER', 'ctc')}"}.get(name, name)
     out.update(engine=label,
                latency_ms=round((time.perf_counter() - t0) * 1000), duration_ms=round(len(pcm) / (RATE * 2) * 1000))
