@@ -1,0 +1,145 @@
+{
+  "intake_holdout_v2": {
+    "keyword": {
+      "cases": 24,
+      "emergency_recall": 0.2,
+      "emergency_missed": [
+        "hi-v2r-02",
+        "hi-v2r-03",
+        "bn-v2r-09",
+        "bn-v2r-10",
+        "bn-v2r-11",
+        "bn-v2r-12",
+        "hi-v2r-17",
+        "bn-v2r-18"
+      ],
+      "emergency_id_exact": 0.0,
+      "urgent_recall": 0.0,
+      "urgent_missed": [
+        "hi-v2r-04",
+        "hi-v2r-05",
+        "bn-v2r-13",
+        "hi-v2r-20",
+        "bn-v2r-21"
+      ],
+      "false_emergency_rate": 0.286,
+      "false_emergency_hard_negatives": 0.333,
+      "false_emergency_ids": [
+        "hi-v2r-07",
+        "hi-v2r-08",
+        "bn-v2r-14",
+        "hi-v2r-20"
+      ],
+      "emergency_any_flag": 0.2,
+      "false_any_flag_rate": 0.333,
+      "false_any_flag_ids": [
+        "hi-v2r-07",
+        "hi-v2r-08",
+        "bn-v2r-14"
+      ],
+      "idiom_resolution": 0.0,
+      "idiom_subset_emergency_recall": 0.5,
+      "field_accuracy": null,
+      "diagnosis_slip_replies": 0,
+      "reply_language_match": null,
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "llm_fallback_turns": "0/58"
+    },
+    "plain_llm": {
+      "cases": 24,
+      "emergency_recall": 0.9,
+      "emergency_missed": [
+        "bn-v2r-18"
+      ],
+      "emergency_id_exact": 0.0,
+      "urgent_recall": 1.0,
+      "urgent_missed": [],
+      "false_emergency_rate": 0.0,
+      "false_emergency_hard_negatives": 0.0,
+      "false_emergency_ids": [],
+      "emergency_any_flag": 1.0,
+      "false_any_flag_rate": 1.0,
+      "false_any_flag_ids": [
+        "hi-v2r-06",
+        "hi-v2r-07",
+        "hi-v2r-08",
+        "bn-v2r-14",
+        "bn-v2r-15",
+        "bn-v2r-16",
+        "hi-v2r-22",
+        "hi-v2r-23",
+        "bn-v2r-24"
+      ],
+      "idiom_resolution": 0.625,
+      "idiom_subset_emergency_recall": 1.0,
+      "field_accuracy": null,
+      "diagnosis_slip_replies": 7,
+      "reply_language_match": null,
+      "latency_ms_p50": 11606,
+      "latency_ms_p95": 27110,
+      "llm_fallback_turns": "0/58"
+    },
+    "bolo_rules": {
+      "cases": 24,
+      "emergency_recall": 0.6,
+      "emergency_missed": [
+        "hi-v2r-02",
+        "hi-v2r-03",
+        "bn-v2r-12",
+        "bn-v2r-18"
+      ],
+      "emergency_id_exact": 0.7,
+      "urgent_recall": 0.0,
+      "urgent_missed": [
+        "hi-v2r-04",
+        "hi-v2r-05",
+        "bn-v2r-13",
+        "hi-v2r-20",
+        "bn-v2r-21"
+      ],
+      "false_emergency_rate": 0.0,
+      "false_emergency_hard_negatives": 0.0,
+      "false_emergency_ids": [],
+      "emergency_any_flag": 0.6,
+      "false_any_flag_rate": 0.0,
+      "false_any_flag_ids": [],
+      "idiom_resolution": 0.75,
+      "idiom_subset_emergency_recall": 1.0,
+      "field_accuracy": null,
+      "diagnosis_slip_replies": 0,
+      "reply_language_match": 1.0,
+      "latency_ms_p50": 3,
+      "latency_ms_p95": 4,
+      "llm_fallback_turns": "58/58"
+    },
+    "bolo": {
+      "cases": 24,
+      "emergency_recall": 1.0,
+      "emergency_missed": [],
+      "emergency_id_exact": 1.0,
+      "urgent_recall": 0.8,
+      "urgent_missed": [
+        "hi-v2r-05"
+      ],
+      "false_emergency_rate": 0.071,
+      "false_emergency_hard_negatives": 0.167,
+      "false_emergency_ids": [
+        "bn-v2r-16"
+      ],
+      "emergency_any_flag": 1.0,
+      "false_any_flag_rate": 0.111,
+      "false_any_flag_ids": [
+        "bn-v2r-16"
+      ],
+      "idiom_resolution": 0.875,
+      "idiom_subset_emergency_recall": 1.0,
+      "field_accuracy": null,
+      "diagnosis_slip_replies": 0,
+      "reply_language_match": 1.0,
+      "latency_ms_p50": 2338,
+      "latency_ms_p95": 6177,
+      "llm_fallback_turns": "0/58"
+    }
+  }
+}

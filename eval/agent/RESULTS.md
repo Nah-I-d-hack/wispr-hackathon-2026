@@ -113,3 +113,22 @@ matches go to a direct yes/no question for every emergency concept, never to an 
   K's real-speech run (#108, `eval/voice/critical_words.py`) and false confirm questions on real calls, which
   `_internal.rf_log` now records.
 
+
+## Fresh held-out v2, AI-written blind subset (29 Nov, run `20261129-163453`)
+
+24 cases in `data/intake_holdout_v2.jsonl` (`*-v2r-*`), written 27 Nov by an agent barred from `agent/` and the older
+sets, frozen before this first run. Agent at main `f8aa555` (after R7 #113, #114). Gemini 3.5 Flash-Lite, free tier.
+
+| metric | keyword | plain_llm | bolo_rules | bolo |
+|---|---|---|---|---|
+| emergency recall (10) | 0.2 | 0.9 | 0.6 | **1.0** |
+| false emergency rate (14) | 0.286 | 0.0 | 0.0 | 0.071 |
+| false any-flag rate | 0.333 | 1.0 | 0.0 | 0.111 |
+| urgent recall (5) | 0.0 | 1.0 | 0.0 | 0.8 |
+| idiom resolution | 0.0 | 0.625 | 0.75 | 0.875 |
+| diagnosis-slip replies | 0 | 7 | 0 | **0** |
+| latency p50 / p95 ms | - | 11606 / 27110 | 3 / 4 | 2338 / 6177 |
+
+Misses: bolo none (false emergency bn-v2r-16); bolo_rules missed hi-v2r-02, hi-v2r-03, bn-v2r-12, bn-v2r-18; plain_llm
+missed bn-v2r-18. **This set is now used once: do not tune the agent on these cases.** Human-written `*-v2k-*`
+cases, if added, get their own run and row.

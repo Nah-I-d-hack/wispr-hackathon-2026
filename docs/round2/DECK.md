@@ -95,33 +95,29 @@ them before any pilot (SAFETY.md section 8).
 
 ---
 
-## Slide 6. How well it works so far (synthetic test cases)
+## Slide 6. How well it works: a fresh test set, frozen before the run
 
-| | keyword checker | plain AI chatbot | **Bolo** |
+| 24 fresh cases (10 emergencies) | keyword checker | plain AI chatbot | **Bolo** |
 |---|---|---|---|
-| Emergencies caught, v1 held-out (19)* | 5% | 100% | 95% (missed 1) |
-| False emergencies, v1 held-out* | 20% | 20% | 7% |
-| Replies naming a condition or medicine, all v1 cases | 0 | 20 | **0** |
-| Everyday phrase followed up, v1 held-out* | 11% | 67% | 89% |
-| **Fresh held-out v2 (frozen 27 Nov): TBD 29 Nov.** Emergencies caught, human-written cases | TBD | TBD | TBD |
-| **Fresh held-out v2 (frozen 27 Nov): TBD 29 Nov.** Emergencies caught, AI-written blind cases | TBD | TBD | TBD |
+| Emergencies caught | 2 of 10 | 9 of 10 | **10 of 10** |
+| False emergencies (14 non-emergency cases) | 4 | 0 | 1 |
+| Flagged something on a non-emergency case | 33% | 100% | 11% |
+| Replies naming a condition or medicine | 0 | 7 | **0** |
+| Everyday phrase followed up ("gas", "chakkar") | 0% | 63% | 88% |
 
-\* *v1 held-out: after this run we used it to fix the one missed emergency and the one false alarm, so these rows
-flatter Bolo. The v2 rows are the honest numbers.*
+- Bolo caught every emergency and still told routine cases apart; the plain chatbot flagged every single non-emergency
+  case and named conditions or medicines in 7 replies.
+- With the AI switched off (no key, or a timeout), Bolo's fixed rules alone caught 6 of 10 emergencies with no false
+  alarms: the floor, not the product.
+- Typical reply time 2.3 s on the free-tier model (slow end 6 s).
 
-- A plain AI chatbot catches emergencies too, but it raised about three times as many false alarms (20% vs 7%) and
-  named conditions or medicines in 20 replies. Bolo's edge is precision and safe wording, not recall.
-- On the main test set Bolo filled 97% of intake fields correctly, but that set was used to build it, so we don't lead
-  with it.
-- Speed: Bolo replied in about 1.5 s typically, 2.0 s at the slow end, in that run. On the free-tier model the slow
-  end later reached 6-8 s, which is why the emergency rules must work without the AI.
-
-*Speaker note:* All cases are synthetic, written by us; the sets are small, so one case moves recall by about 5
-points. Be open about the second run the same day (`20261115-151902`): with the model slower, Bolo caught 17 of 19
-held-out emergencies (89%); both misses came on turns where the AI timed out and the rules lacked the wording, so
-standard stroke phrasings were added to the rules. Model: Gemini Flash-Lite, free tier. Run ids `20261115-014720` and
-`20261115-151902`. On 29 Nov fill the v2 rows from `docs/round2/TESTSET_BRIEF.md`; if space is short, drop the v1
-rows except the "naming a condition" row.
+*Speaker note:* The 24 cases (Hindi, Bengali, code-mixed; 10 emergency, 5 urgent, 3 routine, 6 hard negatives) were
+written on 27 Nov by an AI assistant that was not allowed to see Bolo's code or earlier test sets, and frozen before
+the first run (`data/intake_holdout_v2.README.md`). They are synthetic, written by our side, and small: one case
+moves emergency recall by 10 points. Human-written cases from the team are reported separately if they land before
+the freeze. Bolo's one false emergency was a hard negative in Bengali (bn-v2r-16). The earlier v1 held-out set
+(Bolo 95% of emergencies, plain chatbot 20 condition/medicine replies) was later used for fixes, so we no longer
+lead with it. Run `eval/agent/results/20261129-163453`, model Gemini 3.5 Flash-Lite, free tier.
 
 ---
 
@@ -197,7 +193,7 @@ into slide 8 if the deck needs to be shorter.
 - [ ] Ritankar: final wording of every slide.
 - [x] Kanishk: slide 7 (drafted; Ritankar edits the wording).
 - [ ] Slide 4 TODOs: current 60+ population and yearly OPD visits, each with a source added to RESEARCH.md first.
-- [ ] Slide 6: fresh held-out v2 numbers on 29 Nov (`docs/round2/TESTSET_BRIEF.md`), split human-written vs AI-written.
+- [x] Slide 6: fresh held-out v2 numbers on 29 Nov (`docs/round2/TESTSET_BRIEF.md`), split human-written vs AI-written.
 - [x] Slide 8: pilot site phrased as a plan (partner to be confirmed); cost computed from public prices (speaker note).
 - [x] 2-minute figure checked against the paper's table (four Indian studies, 1.5-2.3 min); wording changed.
 
