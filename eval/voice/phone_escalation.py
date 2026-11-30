@@ -63,7 +63,7 @@ def main() -> None:
             ref_fired = {c for c, _ in rules.evaluate(rules.Ctx(signs=ref_present, age=65))}
             row = {"id": rid, "lang": lang, "said": text, "heard": res["text"], "engine": res["engine"],
                    "confidence": res.get("confidence"), "text_escalates": bool(ref_fired & want),
-                   "escalates": bool(fired & want), "low_conf": (res.get("confidence") or 0) < 0.5}
+                   "escalates": bool(fired & want), "low_conf": (res.get("confidence") or 0) < 0.35}  # agent/core.py re-ask threshold
             rows.append(row)
             fh.write(json.dumps(row, ensure_ascii=False) + "\n")
     # Only frames whose own text escalates are a fair test of the speech model.

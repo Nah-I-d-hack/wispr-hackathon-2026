@@ -30,3 +30,12 @@ def test_per_language_whisper_model(monkeypatch):
     monkeypatch.delenv("WHISPER_MODEL_BN", raising=False)
     assert whisper_model("hi") == "/opt/models/whisper-hindi-small"
     assert whisper_model("bn") == "small" and whisper_model("en") == "small"
+
+
+def test_confidence_calibration():
+    from voice.stt import calibrate
+    assert calibrate(0.82, "/opt/models/whisper-hindi-small") == 0.35
+    assert calibrate(0.70, "/opt/models/whisper-hindi-small") < 0.35      # garbled robot-voice turn: re-ask
+    assert calibrate(0.93, "/opt/models/whisper-hindi-small") > 0.7       # typical good real turn
+    assert calibrate(0.85, "/opt/models/whisper-small-bn") < 0.35
+    assert calibrate(0.6, "small") == 0.6                                  # base model unchanged

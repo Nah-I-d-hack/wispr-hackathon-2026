@@ -89,7 +89,26 @@ def _whisper_stt(pcm: bytes, lang: str, hints: list[str], prompt: str) -> dict:
                                   max_new_tokens=max(16, min(444 - plen, int(secs * 40) + 32)))
     segs = list(segs)
     text = " ".join(s.text.strip() for s in segs).strip()
-    return {"text": text, "language": info.language or lang, **_whisper_confidence(segs, info)}
+    out = {"text": text, "language": info.language or lang, **_whisper_confidence(segs, info)}
+    out["confidence"] = calibrate(out["confidence"], whisper_model(lang))
+    return out
+
+
+# The fine-tunes are overconfident: garbled output still scores 0.6-0.9, so the agent's re-ask (stt_confidence < 0.35)
+# never fired. Raw score at the cut-off, measured on the 8 kHz phone line (docs/SPIKE.md, K6 calibration):
+#   hindi-small 0.82: flags 35/35 garbled robot-voice turns, 0/105 good FLEURS turns (and 3/7 bad ones)
+#   small-bn    0.88: flags 36/39 garbled robot-voice turns, 0/52 good FLEURS turns (real errors: not separable)
+_CUTOFF = {"whisper-hindi-small": 0.82, "whisper-small-bn": 0.88}
+_AGENT_LOW = 0.35
+
+
+def calibrate(raw: float | None, model: str) -> float | None:
+    """Map a model's raw score so its measured cut-off lands on the agent's low-confidence threshold (0.35)."""
+    cut = _CUTOFF.get(os.path.basename(model.rstrip("/")))
+    if raw is None or cut is None:
+        return raw
+    cal = raw * _AGENT_LOW / cut if raw < cut else _AGENT_LOW + (raw - cut) * (1 - _AGENT_LOW) / (1 - cut)
+    return round(max(0.0, min(1.0, cal)), 3)
 
 
 def _whisper_confidence(segs, info) -> dict:

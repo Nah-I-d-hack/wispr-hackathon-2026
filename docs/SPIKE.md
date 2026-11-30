@@ -47,3 +47,36 @@ Latency on this laptop (CPU, int8, 10–15 s clips): p50 2.2 s hi, 3.2 s bn, abo
 - Bengali is still weak: 52% WER, and it missed "bhaari/dabav" (6) and "tension/chinta" (5).
 - This is an adopted open fine-tune, not our own training run. Our own critical-word fine-tune (#101) needs real
   older-voice recordings to be measured against, so it moves after Round 2.
+
+### K6 follow-up (30 Nov): end-to-end phone check, padding, confidence calibration
+
+**Stress test** (`eval/voice/phone_escalation.py`, run in the container): R's 108 native-script emergency frames,
+spoken by espeak-ng (robotic), through the 8 kHz μ-law line, transcribed, then R's rules with no LLM. 83 frames
+escalate from their own text; this counts how many still do after speech.
+
+| model | escalated | missed, low confidence (agent re-asks) | missed, confident |
+|---|---|---|---|
+| whisper-small (old default) | 0 | 41 | 42 |
+| fine-tunes, raw confidence | 9 | 0 | 74 |
+| **fine-tunes, calibrated confidence** | **9** | **71** | **3** |
+
+espeak is far harder to recognise than people. Real speech is the FLEURS table above. What the stress test
+found is that the fine-tunes are **overconfident**: garbled output still scored 0.6–0.9, so the agent's re-ask
+(`stt_confidence < 0.35`) never fired.
+
+**Calibration** (`voice/stt.calibrate`): each fine-tune's raw score is mapped so that a measured cut-off lands on
+0.35. Measured on the phone line:
+- **Hindi, cut-off 0.82:** flags 35/35 garbled robot-voice misses, 0/105 good FLEURS turns, and 3/7 bad ones.
+- **Bengali, cut-off 0.88:** flags 36/39 garbled misses and 0/52 good turns. On real speech, though, right and
+  wrong Bengali transcripts score the same (0.94–0.96), so real Bengali errors can't be flagged. That is a known
+  limit; the read-back is still the safety net there.
+
+**Padding:** turns now get 0.25 s of silence on each side. The endpointer cuts turns exactly at speech onset, and
+the Hindi fine-tune then stopped after two words ('सीने में' for 'सीने में बहुत दर्द है और साँस नहीं आ रही').
+
+**Six simulated calls (main + #113 + this):**
+- 'सीने में बहुत दर्द है और साँस नहीं आ रही' escalates (the old model did too).
+- 'दादाजी बेहोश हो गए हैं' escalates (the old model only asked).
+- The Bengali snake bite is misheard and gets 'please repeat'.
+- The self-harm phrase was misheard as '…छाती हूँ' and got a duration question.
+- The Bengali chest-pain phrase was misheard ('ঘাম' as 'রাম') and got a duration question.
