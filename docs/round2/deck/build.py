@@ -372,7 +372,8 @@ def slides_html() -> list[str]:
                "10 points. Run eval/agent/results/20261129-163453, Gemini 3.5 Flash-Lite, free tier."))
     # 7 -------------------------------------------------------------- dependencies (Kanishk's slide)
     rows = [
-        ("Speech-to-text", "", "the browser's own recogniser; Wispr Flow if a key is set; Whisper on our server for calls",
+        ("Speech-to-text", "", "the browser's own recogniser; Wispr Flow if a key is set; on calls, Whisper on our server "
+         "with open Hindi and Bengali fine-tunes",
          "switch engines with one setting. Whisper runs on our own CPU (free, no internet), and typing always works"),
         ("AI understanding", "Gemini Flash-Lite, free tier", "understands free-form answers",
          "on a 3 s timeout that turn uses the rules alone; with no key, the whole agent runs on rules"),
@@ -387,10 +388,12 @@ def slides_html() -> list[str]:
              + "".join(f"<tr><td>{a}{f'<small>{b}</small>' if b else ''}</td><td>{c}</td><td class=\"fb\">{d}</td></tr>"
                        for a, b, c, d in rows) + "</tbody></table>")
     s.append(page(7, "Dependencies", "What Bolo depends on, and what happens when it fails",
-        table + '<div class="pair"><div><b>Emergencies run on fixed rules</b>, in milliseconds, with no AI model and no '
-        "internet. No outage, quota or bill can silence a red flag.</div>"
-        "<div><b>It starts with no API keys at all:</b> <code>docker compose up</code> gives a working "
-        "intake in one container. Each key only improves a part.</div></div>"))
+        table + '<div class="pair"><div><b>Emergencies run on fixed rules</b>, with no AI model, no internet and no '
+        "keys: <code>docker compose up</code> gives a working intake in one container. No outage, quota or bill can "
+        "silence a red flag.</div>"
+        "<div><b>Calls hear Hindi and Bengali far better</b> with open fine-tuned Whisper: word errors Hindi "
+        "78% &rarr; 14%, Bengali 104% &rarr; 52%. About 1.5 s from the caller finishing to Bolo's reply.</div></div>",
+        source="Speech: FLEURS test (CC BY 4.0), adults reading, held out; small samples. docs/SPIKE.md."))
     # 8 -------------------------------------------------------------- launch
     ms = [
         ("", "December", "Before any patient", "A doctor reviews the red-flag rules; we test on real recorded voices and fix what breaks."),

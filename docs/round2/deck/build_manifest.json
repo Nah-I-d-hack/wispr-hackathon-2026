@@ -1,18 +1,18 @@
 {
-  "built_at": "2026-11-29T18:56:11+00:00",
-  "git_sha": "89727af81542365b68f9d27d84858b61a08732a1",
+  "built_at": "2026-11-30T00:20:51+00:00",
+  "git_sha": "05ae5d6ae2e818b7f72f081a4e81cc3030249dd5",
   "input": {
     "path": "docs/round2/DECK.md",
-    "sha256": "75df6ad80225d9561ca602b76dcccbe1949fa82177624051515540371277e17c"
+    "sha256": "1f302100626a291dddcfaca04881c925eddcf31130e0fe0559145a7b990b13ad"
   },
-  "browser": "chrome.exe",
+  "browser": "headless_shell",
   "outputs": {
     "html": "docs/round2/deck/deck.html",
     "notes": "docs/round2/deck/SPEAKER_NOTES.md",
     "pdf": "docs/round2/Bolo_Round2_Deck.pdf"
   },
   "slides": 9,
-  "pdf_bytes": 810550,
+  "pdf_bytes": 902019,
   "pages": 9,
   "page_size_pt": [
     960,
