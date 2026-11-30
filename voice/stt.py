@@ -61,7 +61,10 @@ def warm_up() -> None:
 
 def _whisper_stt(pcm: bytes, lang: str, hints: list[str], prompt: str) -> dict:
     import array
-    a = array.array("h"); a.frombytes(pcm)
+    # 0.25 s of silence each side: the endpointer cuts turns right at speech onset, and the Hindi fine-tune then
+    # stopped after two words ('सीने में' for 'सीने में बहुत दर्द है और साँस नहीं आ रही'). Padded, it hears it all.
+    pad = b"\x00\x00" * (RATE // 4)
+    a = array.array("h"); a.frombytes(pad + pcm + pad)
     audio = [x / 32768.0 for x in a]
     try:
         import numpy as np
