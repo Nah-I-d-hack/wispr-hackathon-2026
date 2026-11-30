@@ -124,7 +124,7 @@ lead with it. Run `eval/agent/results/20261129-163453`, model Gemini 3.5 Flash-L
 
 | depends on | today | if it gets costly or stops working |
 |---|---|---|
-| **Speech-to-text** | the browser's own recogniser; Wispr Flow if a key is set; Whisper on our server for calls | switch engines with one setting. Whisper runs on our own CPU (free, no internet), and typing always works |
+| **Speech-to-text** | the browser's own recogniser; Wispr Flow if a key is set; on calls, Whisper on our server with open Hindi and Bengali fine-tunes | switch engines with one setting. Whisper runs on our own CPU (free, no internet), and typing always works |
 | **AI understanding** (Gemini Flash-Lite, free tier) | understands free-form answers | on a 3 s timeout that turn uses the rules alone; with no key, the whole agent runs on rules. Emergencies never depend on it |
 | **Voice out** | the phone's built-in voices; Google voices for phone calls | captions on screen; a free local voice (espeak-ng) on calls |
 | **Network** | needed for the hosted engines | rules and Whisper run inside our own container, on a laptop or clinic PC with no internet. If the agent can't be reached, Bolo says so and keeps the conversation |
@@ -134,8 +134,11 @@ lead with it. Run `eval/agent/results/20261129-163453`, model Gemini 3.5 Flash-L
   can silence a red flag.
 - **It starts with no API keys at all:** `docker compose up` gives a working intake in one container. Each key only
   improves a part (better recognition, better understanding, better voices).
-- **Speed today:** about 1.4 s from the caller finishing to Bolo's spoken reply on a simulated phone call (Whisper on CPU,
-  rules-only agent).
+- **Calls hear Hindi and Bengali far better with open fine-tuned Whisper** (FLEURS test, real speech, held out):
+  Hindi word errors 78% → 14%, critical words heard 1/10 → 9/10; Bengali 104% → 52%, 0/17 → 4/17. Confidence is
+  calibrated so a garbled turn gets "please repeat" (#108, docs/SPIKE.md).
+- **Speed today:** about 1.5 s from the caller finishing to Bolo's reply on a simulated phone call (fine-tuned Whisper
+  on a laptop CPU, rules-only agent).
 - **The real cost risk is the AI model**, not speech. If the free tier ends, we can fine-tune a small open model to
   run on our own hardware. We have done this before: a 3B model fine-tuned for tool calling beat its 14B teacher (a
   separate hackathon project).
